@@ -3,310 +3,356 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Giorgio Saracco · Business Planning Lead</title>
-  <meta name="description" content="Giorgio Saracco – Business Planning leader connecting consumer demand, financial targets and inventory health into clear decisions, using AI and digital tools to help leaders decide faster." />
-  <meta property="og:title" content="Giorgio Saracco · Business Planning Lead" />
-  <meta property="og:description" content="Planning, inventory and strategic operations – turning complex plans into clear decisions, with AI-enabled tools." />
+  <title>Giorgio Saracco · Business Planning</title>
+  <meta name="description" content="Giorgio Saracco – from the factory floor to the business plan. 10 years at Nike across logistics, inventory, supply and business planning, building AI tools that help leaders decide faster." />
+  <meta property="og:title" content="Giorgio Saracco · Business Planning" />
+  <meta property="og:description" content="From the factory floor to the business plan – connecting every step between product and P&amp;L." />
   <meta property="og:image" content="https://phettariello.github.io/GiorgioSaracco/img/photo.jpg" />
   <meta property="og:type" content="website" />
   <link rel="icon" href="img/photo.jpg" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=3" />
   <script>
-    // Apply saved theme before paint (avoids flash)
-    (function(){try{var t=localStorage.getItem('gs-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+    (function(){try{var t=localStorage.getItem('gs-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
 </head>
 <body>
-  <header class="nav" id="main-nav">
-    <a class="brand" href="#top">GS</a>
-    <nav id="nav-links" class="nav-links">
-      <a href="#about" data-i18n="nav.about">About</a>
-      <a href="#experience" data-i18n="nav.experience">Experience</a>
-      <a href="#projects" data-i18n="nav.projects">Projects</a>
-      <a href="#education" data-i18n="nav.education">Education</a>
-      <a href="#beyond" data-i18n="nav.beyond">Beyond</a>
-      <a href="#contact" data-i18n="nav.contact">Contact</a>
-    </nav>
-    <div class="nav-tools">
-      <div class="lang" role="group" aria-label="Language">
-        <button type="button" data-lang="en">EN</button>
-        <button type="button" data-lang="it">IT</button>
-        <button type="button" data-lang="es">ES</button>
-      </div>
-      <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle light/dark mode">◐</button>
-      <button type="button" id="hamburger" class="icon-btn hamburger" aria-label="Menu" aria-expanded="false">☰</button>
+<header class="nav">
+  <a class="brand" href="#top">GS</a>
+  <nav id="nav-links" class="nav-links">
+    <a href="#journey" data-i18n="nav.journey">Journey</a>
+    <a href="#career" data-i18n="nav.career">Career</a>
+    <a href="#skills" data-i18n="nav.skills">Skills</a>
+    <a href="#projects" data-i18n="nav.projects">Built with AI</a>
+    <a href="#education" data-i18n="nav.education">Education</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="nav-tools">
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-label="English"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></svg><span>EN</span></button>
+      <button type="button" data-lang="it" aria-label="Italiano"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></svg><span>IT</span></button>
+      <button type="button" data-lang="es" aria-label="Español"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></svg><span>ES</span></button>
     </div>
-  </header>
+    <button type="button" id="theme-toggle" class="icon-btn" aria-label="Light / dark mode">◐</button>
+    <button type="button" id="hamburger" class="icon-btn hamburger" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</header>
 
-  <main id="top">
-    <!-- HERO -->
-    <section class="hero">
-      <img class="avatar" src="img/photo.jpg" alt="Portrait of Giorgio Saracco" width="220" height="220" />
-      <div class="hero-text">
-        <p class="eyebrow" data-i18n="hero.eyebrow">Business Planning · Inventory · AI-enabled planning</p>
-        <h1>Giorgio Saracco</h1>
-        <p class="lead" data-i18n="hero.lead">I turn complex plans into clear decisions. I connect consumer demand, financial targets and inventory health – and build AI-enabled tools that help leaders decide faster.</p>
-        <div class="cta">
-          <a class="btn primary" href="cv.pdf" download data-i18n="cta.cv">Download CV</a>
-          <a class="btn" href="#contact" data-i18n="cta.contact">Get in touch</a>
-        </div>
-        <p class="location" data-i18n="hero.location">Amsterdam, NL</p>
-      </div>
-    </section>
-
-    <!-- IMPACT -->
-    <section class="stats reveal" aria-label="Selected impact">
-      <div><span class="num">$8.9B</span><span class="lbl" data-i18n="stat.1">EMEA inventory portfolio led</span></div>
-      <div><span class="num">-15%</span><span class="lbl" data-i18n="stat.2">excess inventory, service maintained</span></div>
-      <div><span class="num">-4 mo</span><span class="lbl" data-i18n="stat.3">lead time on a critical football program</span></div>
-      <div><span class="num">9 yrs</span><span class="lbl" data-i18n="stat.4">across Nike &amp; Converse EMEA</span></div>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about" class="reveal">
-      <h2 data-i18n="about.title">What I bring</h2>
-      <div class="cards">
-        <article class="card">
-          <h3 data-i18n="about.1.t">End-to-end planning view</h3>
-          <p data-i18n="about.1.p">From supply and inventory to the business plan: I see how a decision on demand, capacity or allocation lands on revenue, margin and inventory health.</p>
-        </article>
-        <article class="card">
-          <h3 data-i18n="about.2.t">From reporting to decisions</h3>
-          <p data-i18n="about.2.p">I translate plan movements into clear recommendations, trade-offs and actions that senior leaders can act on.</p>
-        </article>
-        <article class="card">
-          <h3 data-i18n="about.3.t">AI as a planning lever</h3>
-          <p data-i18n="about.3.p">I design and build digital tools myself – dashboards, automation and apps – to remove manual work and accelerate insight.</p>
-        </article>
-        <article class="card">
-          <h3 data-i18n="about.4.t">Alignment without authority</h3>
-          <p data-i18n="about.4.p">I bring Finance, Sales, Assortment Planning, Inventory and Global teams to one plan and one set of priorities.</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="reveal">
-      <h2 data-i18n="exp.title">Experience</h2>
-      <ol class="timeline">
-        <li>
-          <div class="when" data-i18n="exp.1.when">Aug 2026 – Present</div>
-          <div class="what">
-            <h3>Lead Business Planning – Football <span class="tag" data-i18n="tag.stretch">Stretch</span></h3>
-            <p class="org">Nike EMEA · Hilversum</p>
-            <p class="summary" data-i18n="exp.1.s">Own the EMEA Football Business Plan across Sport and Marketplace.</p>
-            <button type="button" class="toggle" aria-expanded="false"><span data-i18n="ui.details">Details</span> <span class="arrow">▾</span></button>
-            <ul class="details">
-              <li data-i18n="exp.1.b1">Balance revenue, margin, inventory and productivity across seasons.</li>
-              <li data-i18n="exp.1.b2">Designed and built an AI-enabled leadership dashboard that brings multi-season performance, plan evolution, risks and opportunities into one view – moving reviews from reporting to decisions.</li>
-              <li data-i18n="exp.1.b3">Translate complex plan movements into clear recommendations, trade-offs and actions for senior leaders.</li>
-              <li data-i18n="exp.1.b4">Drive alignment without formal authority across Finance, Sales, Assortment Planning, Inventory and Global teams.</li>
-            </ul>
-          </div>
-        </li>
-        <li>
-          <div class="when" data-i18n="exp.2.when">Oct 2023 – Jul 2026</div>
-          <div class="what">
-            <h3>Senior Planner, Supply &amp; Inventory – Football</h3>
-            <p class="org">Nike EMEA · Hilversum</p>
-            <p class="summary" data-i18n="exp.2.s">Turned demand, constraints and priorities into clear supply and inventory decisions for EMEA Football.</p>
-            <button type="button" class="toggle" aria-expanded="false"><span data-i18n="ui.details">Details</span> <span class="arrow">▾</span></button>
-            <ul class="details">
-              <li data-i18n="exp.2.b1">Drove seasonal trade-offs across revenue, inventory and capacity, influencing global allocation and sourcing for 8 major clubs.</li>
-              <li data-i18n="exp.2.b2">Redesigned Nike's most critical responsive football program, cutting delivery lead time by 4 months and restoring partner trust.</li>
-              <li data-i18n="exp.2.b3">Developed a Buy Sign-Off Report adopted by 40 planners to reduce overbuying and speed up decisions.</li>
-              <li data-i18n="exp.2.b4">Scaled AI-enabled tools and automation; coached planners on analytics, storytelling and decision quality.</li>
-            </ul>
-          </div>
-        </li>
-        <li>
-          <div class="when" data-i18n="exp.3.when">Sep 2022 – Oct 2023</div>
-          <div class="what">
-            <h3>Manager, Strategic Operations &amp; Inventory <span class="tag" data-i18n="tag.stretch">Stretch</span></h3>
-            <p class="org">Nike EMEA · Hilversum</p>
-            <p class="summary" data-i18n="exp.3.s">Led EMEA inventory strategy and operating rhythm, connecting performance signals to sharper decisions.</p>
-            <button type="button" class="toggle" aria-expanded="false"><span data-i18n="ui.details">Details</span> <span class="arrow">▾</span></button>
-            <ul class="details">
-              <li data-i18n="exp.3.b1">Led EMEA inventory strategy across a $8.9B portfolio, reducing excess inventory by 15% while maintaining service. Recognised with the Maxime Award.</li>
-              <li data-i18n="exp.3.b2">Led inventory optimisation and closeout initiatives aligned with financial and marketplace priorities.</li>
-              <li data-i18n="exp.3.b3">Ran weekly Business Reviews for a 50-person team, surfacing risks early and driving corrective action.</li>
-              <li data-i18n="exp.3.b4">Led Development Days on communication and feedback; the team scored 97% in the annual engagement survey.</li>
-            </ul>
-          </div>
-        </li>
-        <li>
-          <div class="when" data-i18n="exp.4.when">Jul 2021 – Sep 2022</div>
-          <div class="what">
-            <h3>Senior Planner, Supply &amp; Inventory – Premium Collaborations</h3>
-            <p class="org">Nike EMEA · Hilversum</p>
-            <p class="summary" data-i18n="exp.4.s">Planned premium collaborations and high-heat launches across EMEA, balancing scarcity, speed and execution.</p>
-            <button type="button" class="toggle" aria-expanded="false"><span data-i18n="ui.details">Details</span> <span class="arrow">▾</span></button>
-            <ul class="details">
-              <li data-i18n="exp.4.b1">Turned commercial ambition into allocation and capacity decisions for Off-White and Travis Scott across EMEA, accelerating first-week sell-through.</li>
-              <li data-i18n="exp.4.b2">Built an Excel template connected to SAP data, improving buy accuracy and cutting manual work.</li>
-            </ul>
-          </div>
-        </li>
-        <li>
-          <div class="when" data-i18n="exp.5.when">Sep 2018 – Jul 2021</div>
-          <div class="what">
-            <h3>Inventory Management Specialist &amp; Interim Manager</h3>
-            <p class="org">Converse EMEA · Hilversum</p>
-            <p class="summary" data-i18n="exp.5.s">Led Converse inventory operations, combining team leadership, control and faster supply response.</p>
-            <button type="button" class="toggle" aria-expanded="false"><span data-i18n="ui.details">Details</span> <span class="arrow">▾</span></button>
-            <ul class="details">
-              <li data-i18n="exp.5.b1">Led a 5-person team as interim manager across ~20M units and ~$800M revenue.</li>
-              <li data-i18n="exp.5.b2">Drove the Read &amp; React program for Chuck Taylor, enabling short lead-time supply.</li>
-              <li data-i18n="exp.5.b3">Built a coverage report adopted by 500+ EMEA users.</li>
-            </ul>
-          </div>
-        </li>
-        <li>
-          <div class="when" data-i18n="exp.6.when">Sep 2017 – Sep 2018</div>
-          <div class="what">
-            <h3>Supply Chain Inbound Specialist</h3>
-            <p class="org">Converse EMEA · Hilversum</p>
-            <p class="summary" data-i18n="exp.6.s">Managed inbound flow from global sources to the European logistics centre.</p>
-            <button type="button" class="toggle" aria-expanded="false"><span data-i18n="ui.details">Details</span> <span class="arrow">▾</span></button>
-            <ul class="details">
-              <li data-i18n="exp.6.b1">Owned Converse EMEA inbound flow by vessel and airfreight.</li>
-              <li data-i18n="exp.6.b2">Led communication with 3PL partners in Monthly Business Reviews.</li>
-            </ul>
-          </div>
-        </li>
-        <li>
-          <div class="when" data-i18n="exp.7.when">Mar 2017 – Aug 2017</div>
-          <div class="what">
-            <h3>Inventory Management Intern</h3>
-            <p class="org">Converse EMEA · Hilversum</p>
-            <p class="summary" data-i18n="exp.7.s">Where it started: order flow, stakeholder alignment and marketplace service.</p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="reveal">
-      <h2 data-i18n="proj.title">Digital projects</h2>
-
-      <!-- Dashboard -->
-      <article class="card project">
-        <p class="eyebrow" data-i18n="proj.dash.eyebrow">Planning automation · built with AI</p>
-        <h3 data-i18n="proj.dash.t">Leadership planning dashboard</h3>
-        <p data-i18n="proj.dash.p">Monthly plan reviews relied on manual exports and slides. I built an interactive, reusable view of multi-season performance, plan evolution, risks and opportunities – so reviews start from decisions, not from reporting.</p>
-
-        <div class="mock" aria-label="Illustrative dashboard mock-up">
-          <div class="mock-tabs" role="tablist">
-            <button type="button" role="tab" class="active" data-view="v1" data-i18n="mock.tab1">Executive Summary</button>
-            <button type="button" role="tab" data-view="v2" data-i18n="mock.tab2">Growth Walk</button>
-            <button type="button" role="tab" data-view="v3" data-i18n="mock.tab3">Risks &amp; Opportunities</button>
-          </div>
-
-          <div class="mock-view active" id="v1">
-            <div class="kpis">
-              <div class="kpi"><span class="k-lbl" data-i18n="mock.k1">Revenue vs Target</span><span class="k-val up">+2.4%</span></div>
-              <div class="kpi"><span class="k-lbl" data-i18n="mock.k2">Revenue vs LY</span><span class="k-val up">+8.1%</span></div>
-              <div class="kpi"><span class="k-lbl" data-i18n="mock.k3">Change vs prior plan</span><span class="k-val down">-1.3%</span></div>
-              <div class="kpi"><span class="k-lbl" data-i18n="mock.k4">Margin vs Target</span><span class="k-val up">+0.6 pt</span></div>
-            </div>
-            <svg class="bars" viewBox="0 0 400 140" role="img" aria-label="Illustrative multi-season bars">
-              <g class="bar-ly"><rect x="30" y="70" width="22" height="50"/><rect x="120" y="60" width="22" height="60"/><rect x="210" y="55" width="22" height="65"/><rect x="300" y="45" width="22" height="75"/></g>
-              <g class="bar-op"><rect x="54" y="62" width="22" height="58"/><rect x="144" y="48" width="22" height="72"/><rect x="234" y="40" width="22" height="80"/><rect x="324" y="25" width="22" height="95"/></g>
-              <g class="axis-lbl"><text x="53" y="135">Season 1</text><text x="143" y="135">Season 2</text><text x="233" y="135">Season 3</text><text x="323" y="135">Season 4</text></g>
-            </svg>
-            <p class="legend"><span class="sw ly"></span><span data-i18n="mock.ly">Last year</span> <span class="sw op"></span><span data-i18n="mock.op">Current plan</span></p>
-          </div>
-
-          <div class="mock-view" id="v2">
-            <svg class="walk" viewBox="0 0 400 160" role="img" aria-label="Illustrative growth walk from prior plan to current plan">
-              <rect class="w-total" x="20" y="60" width="50" height="80"/>
-              <rect class="w-up" x="90" y="44" width="50" height="16"/>
-              <rect class="w-up" x="160" y="34.4" width="50" height="9.6"/>
-              <rect class="w-down" x="230" y="34.4" width="50" height="6.4"/>
-              <rect class="w-total" x="300" y="40.8" width="50" height="99.2"/>
-              <g class="w-val"><text x="45" y="54">100</text><text x="115" y="38">+20</text><text x="185" y="28">+12</text><text x="255" y="54">-8</text><text x="325" y="35">124</text></g>
-              <g class="axis-lbl"><text x="45" y="155" data-i18n="mock.w1">Prior plan</text><text x="115" y="155">Footwear</text><text x="185" y="155">Apparel</text><text x="255" y="155">Equipment</text><text x="325" y="155" data-i18n="mock.w5">Current plan</text></g>
-            </svg>
-            <p class="legend" data-i18n="mock.walknote">Indexed to prior plan = 100. Shows which product areas drive the change between plan submissions.</p>
-          </div>
-
-          <div class="mock-view" id="v3">
-            <ul class="ro">
-              <li><span class="flag opp">▲</span><span data-i18n="mock.r1">Major tournament demand above plan – upside if capacity is secured early</span><b>+x.x</b></li>
-              <li><span class="flag opp">▲</span><span data-i18n="mock.r2">New team assets launching in-season</span><b>+x.x</b></li>
-              <li><span class="flag risk">▼</span><span data-i18n="mock.r3">Wholesale partner cutting future orders</span><b>-x.x</b></li>
-              <li><span class="flag risk">▼</span><span data-i18n="mock.r4">Late product delivery shifting revenue to next season</span><b>-x.x</b></li>
-            </ul>
-            <p class="legend" data-i18n="mock.ronote">Each risk and opportunity is sized and linked to an owner and an action.</p>
-          </div>
-          <p class="disclaimer" data-i18n="mock.disc">Illustrative mock-up – invented numbers, no company data.</p>
-        </div>
-      </article>
-
-      <!-- Vocabulist -->
-      <article class="card project">
-        <p class="eyebrow" data-i18n="proj.voc.eyebrow">Built end to end with AI</p>
-        <h3 data-i18n="proj.voc.t">Vocabulist – Dutch-learning app</h3>
-        <p data-i18n="proj.voc.p">I built the app I needed to learn Dutch: a validated bilingual dataset of 5,000 words, adaptive difficulty, definitions and irregular-verb practice, with a way for learners to report translation issues.</p>
-        <div class="gallery">
-          <img src="img/vocab-home.jpg" alt="Vocabulist home screen" onerror="this.remove()" />
-          <img src="img/vocab-play.jpg" alt="Vocabulist word game" onerror="this.remove()" />
-          <img src="img/vocab-verbs.jpg" alt="Vocabulist irregular verbs practice" onerror="this.remove()" />
-        </div>
-        <a class="btn small" href="https://dutch-vocab-game.vercel.app/" target="_blank" rel="noopener" data-i18n="proj.voc.cta">Try it →</a>
-      </article>
-    </section>
-
-    <!-- EDUCATION + EARLY -->
-    <section id="education" class="reveal">
-      <h2 data-i18n="edu.title">Education &amp; early career</h2>
-      <div class="cards">
-        <article class="card edu"><span class="year">2017</span><h3>MSc Industrial Production &amp; Technological Innovation Engineering</h3><p>Politecnico di Torino · Turin, Italy</p><span class="tag" data-i18n="edu.full">Full marks</span></article>
-        <article class="card edu"><span class="year">2016</span><h3>Master in Business Administration &amp; Industrial Production Systems</h3><p>UIC Barcelona · Barcelona, Spain</p></article>
-        <article class="card edu"><span class="year">2015</span><h3>BSc Industrial Production Engineering</h3><p>Politecnico di Torino · Turin, Italy</p></article>
-        <article class="card edu"><span class="year">2014</span><h3>Higher Certificate in Business</h3><p>Athlone Institute of Technology · Athlone, Ireland</p></article>
-      </div>
-      <h3 class="sub" data-i18n="early.title">Before Nike</h3>
-      <div class="cards">
-        <article class="card edu"><span class="year">2014</span><h3>JOMC Olsa – Production Engineer</h3><p>Haining, China</p><p data-i18n="early.1">Designed a new production department layout later approved by BMW as a best-practice benchmark; improved takt and idle time.</p></article>
-        <article class="card edu"><span class="year">2014</span><h3>SIT Logistics – Business Analyst</h3><p>Turin, Italy</p><p data-i18n="early.2">Analysed logistics and quality service performance to support operational decisions – my first link between data and decisions.</p></article>
-      </div>
-      <h3 class="sub" data-i18n="skills.title">Tools &amp; languages</h3>
-      <ul class="chips">
-        <li>Excel (advanced)</li><li>o9</li><li>Power BI</li><li>Tableau</li><li>SAP</li><li data-i18n="skills.ai">Copilot &amp; AI tools</li>
-      </ul>
-      <ul class="chips">
-        <li data-i18n="lang.it">Italian – native</li><li data-i18n="lang.en">English – fluent</li><li data-i18n="lang.es">Spanish – fluent</li><li data-i18n="lang.nl">Dutch – basic</li>
-      </ul>
-    </section>
-
-    <!-- BEYOND -->
-    <section id="beyond" class="reveal">
-      <h2 data-i18n="beyond.title">Beyond the desk</h2>
-      <div class="cards three">
-        <article class="card"><span class="ico">🏃</span><h3 data-i18n="b.1.t">Marathon</h3><p class="stat">Paris 2022 · 3h 30min</p><p data-i18n="b.1.p">Pacing, planning, and not quitting when it gets hard.</p></article>
-        <article class="card"><span class="ico">🏆</span><h3 data-i18n="b.2.t">Futsal captain</h3><p class="stat" data-i18n="b.2.s">Champion among 120 teams</p><p data-i18n="b.2.p">Competitive, team-first, always looking for the winning play.</p></article>
-        <article class="card"><span class="ico">♟️</span><h3 data-i18n="b.3.t">Chess</h3><p class="stat">1700 ELO</p><p data-i18n="b.3.p">Patience, long-term thinking and the cost of reactive decisions.</p></article>
-        <article class="card"><span class="ico">🏄</span><h3 data-i18n="b.4.t">Surf</h3><p class="stat" data-i18n="b.4.s">Reading waves, adapting fast</p><p data-i18n="b.4.p">Reading unpredictable conditions and reacting in real time – not unlike volatile markets.</p></article>
-        <article class="card"><span class="ico">🎸</span><h3 data-i18n="b.5.t">Guitar</h3><p class="stat" data-i18n="b.5.s">Creative outlet</p><p data-i18n="b.5.p">Structure and creativity in equal measure.</p></article>
-        <article class="card"><span class="ico">🤖</span><h3 data-i18n="b.6.t">AI builder</h3><p class="stat" data-i18n="b.6.s">Macros · agents · apps · this website</p><p data-i18n="b.6.p">Not a developer by trade, but building with AI every week. Curiosity is the only requirement.</p></article>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="contact reveal">
-      <h2 data-i18n="contact.title">Let's talk</h2>
-      <p data-i18n="contact.p">Open to conversations about business planning, S&amp;OP and AI in planning.</p>
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <img class="avatar" src="img/photo.jpg" alt="Giorgio Saracco" width="210" height="210" />
+    <div>
+      <p class="eyebrow" data-i18n="hero.eyebrow">Business Planning · Supply &amp; Inventory · AI-enabled planning</p>
+      <h1>Giorgio Saracco</h1>
+      <p class="lead" data-i18n="hero.lead">From the factory floor to the business plan – I connect every step between product and P&amp;L, and build AI tools that help leaders decide faster.</p>
+      <p class="badge"><b data-i18n="hero.years">10 years at Nike</b> · <span data-i18n="hero.loc">Amsterdam, NL</span></p>
       <div class="cta">
-        <a class="btn primary" href="mailto:saracco249@gmail.com">saracco249@gmail.com</a>
-        <a class="btn" href="tel:+31615594903">+31 615 594 903</a>
-        <a class="btn" href="https://www.linkedin.com/in/giorgio-saracco-284308b8/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="btn" href="cv.pdf" download data-i18n="cta.cv">Download CV</a>
+        <a class="btn primary" href="cv.pdf" download data-i18n="cta.cv">Download CV</a>
+        <a class="btn" href="#contact" data-i18n="cta.contact">Get in touch</a>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <footer>© <span id="year"></span> Giorgio Saracco · <a href="#projects" data-i18n="footer.built">Designed and built with AI</a></footer>
-  <script src="script.js"></script>
+  <!-- JOURNEY -->
+  <section id="journey" class="reveal">
+    <h2 data-i18n="j.title">End to end, step by step</h2>
+    <p class="intro" data-i18n="j.intro">I've worked my way along the value chain. Each step added a piece of the picture – from how product is made to how the plan lands on the P&amp;L.</p>
+    <ol class="chain">
+      <li data-stage="mfg"><span class="dot"></span><b data-i18n="st.mfg">Manufacturing</b><small>JOMC Olsa</small></li>
+      <li data-stage="log"><span class="dot"></span><b data-i18n="st.log">Logistics</b><small>SIT · Converse</small></li>
+      <li data-stage="inv"><span class="dot"></span><b data-i18n="st.inv">Inventory</b><small>Converse · Nike</small></li>
+      <li data-stage="sup"><span class="dot"></span><b data-i18n="st.sup">Supply</b><small>Nike</small></li>
+      <li data-stage="bp" class="now"><span class="dot"></span><b data-i18n="st.bp">Business Planning</b><small>Nike Football</small></li>
+      <li class="next"><span class="dot"></span><b data-i18n="st.next">Next</b><small data-i18n="st.nextsub">Closer to the consumer and the marketplace</small></li>
+    </ol>
+    <div class="cols">
+      <div class="card">
+        <p class="eyebrow" data-i18n="j.learned">What I've learned</p>
+        <ul class="plain">
+          <li><b data-i18n="l.1.t">End-to-end planning</b><span data-i18n="l.1.p">Connecting demand, supply, inventory and finance into one plan.</span></li>
+          <li><b data-i18n="l.2.t">Trade-offs under pressure</b><span data-i18n="l.2.p">Balancing revenue, inventory and service in a high-pace, World Cup environment.</span></li>
+          <li><b data-i18n="l.3.t">Cross-functional influence</b><span data-i18n="l.3.p">Aligning partners on shared priorities and turning data into clear recommendations.</span></li>
+        </ul>
+      </div>
+      <div class="card accent">
+        <p class="eyebrow" data-i18n="j.next">Where I'm focusing next</p>
+        <ul class="plain">
+          <li><b data-i18n="n.1.t">Closer to the marketplace</b><span data-i18n="n.1.p">Consumer, partner and assortment decisions.</span></li>
+          <li><b data-i18n="n.2.t">In-season trading</b><span data-i18n="n.2.p">Reading performance early and making investment trade-offs.</span></li>
+          <li><b data-i18n="n.3.t">Portfolio ownership</b><span data-i18n="n.3.p">Owning outcomes, from fact base to decision and follow-through.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREER -->
+  <section id="career" class="reveal">
+    <h2 data-i18n="c.title">Career</h2>
+    <div class="filter-bar" id="filter-bar" hidden aria-live="polite">
+      <span data-i18n="ui.showing">Showing where I built:</span> <b id="filter-name"></b>
+      <button type="button" id="filter-clear" class="link-btn" data-i18n="ui.clear">Clear ✕</button>
+    </div>
+
+    <h3 class="group">Nike, Inc. <span class="muted" data-i18n="c.nikesub">· Nike &amp; Converse EMEA, Hilversum</span></h3>
+    <ol class="tl">
+      <li class="role" id="r-bp" data-role="bp" data-stage="bp">
+        <div class="when" data-i18n="d.bp">Aug 2026 – Present</div>
+        <div class="what">
+          <h4>Lead Business Planning – Football <span class="tag" data-i18n="tag.stretch">Stretch</span></h4>
+          <p class="org">Nike EMEA <span class="stage" data-i18n="st.bp">Business Planning</span></p>
+          <p class="sum" data-i18n="r.bp.s">Own the EMEA Football Business Plan across Sport and Marketplace.</p>
+          <div class="role-skills" data-for="bp"></div>
+          <button type="button" class="more" aria-expanded="false"><span class="lbl-show" data-i18n="ui.show">Show details</span><span class="lbl-hide" data-i18n="ui.hide">Hide details</span> <span class="ch">▾</span></button>
+          <div class="det"><ul>
+            <li data-i18n="r.bp.1">Balance revenue, margin, inventory and productivity across seasons.</li>
+            <li data-i18n="r.bp.2">Designed and built an AI-enabled leadership dashboard that brings multi-season performance, plan evolution, risks and opportunities into one view – moving reviews from reporting to decisions.</li>
+            <li data-i18n="r.bp.3">Translate complex plan movements into clear recommendations, trade-offs and actions for senior leaders.</li>
+            <li data-i18n="r.bp.4">Align Finance, Sales, Assortment Planning, Inventory and Global teams on one plan.</li>
+          </ul></div>
+        </div>
+      </li>
+      <li class="role" id="r-ftbl" data-role="ftbl" data-stage="sup">
+        <div class="when" data-i18n="d.ftbl">Oct 2023 – Jul 2026</div>
+        <div class="what">
+          <h4>Senior Planner, Supply &amp; Inventory – Football</h4>
+          <p class="org">Nike EMEA <span class="stage" data-i18n="st.sup">Supply</span></p>
+          <p class="sum" data-i18n="r.ftbl.s">Turned demand, constraints and priorities into clear supply and inventory decisions for EMEA Football.</p>
+          <div class="role-skills" data-for="ftbl"></div>
+          <button type="button" class="more" aria-expanded="false"><span class="lbl-show" data-i18n="ui.show">Show details</span><span class="lbl-hide" data-i18n="ui.hide">Hide details</span> <span class="ch">▾</span></button>
+          <div class="det"><ul>
+            <li data-i18n="r.ftbl.1">Drove seasonal trade-offs across revenue, inventory and capacity, influencing global allocation and sourcing for 8 major clubs.</li>
+            <li data-i18n="r.ftbl.2">Redesigned the most critical responsive football program, cutting delivery lead time by 4 months and restoring partner trust.</li>
+            <li data-i18n="r.ftbl.3">Scaled AI-enabled tools and automation; coached planners on analytics, storytelling and decision quality.</li>
+          </ul></div>
+        </div>
+      </li>
+      <li class="role" id="r-ops" data-role="ops" data-stage="inv">
+        <div class="when" data-i18n="d.ops">Sep 2022 – Oct 2023</div>
+        <div class="what">
+          <h4>Manager, Strategic Operations &amp; Inventory <span class="tag" data-i18n="tag.stretch">Stretch</span></h4>
+          <p class="org">Nike EMEA <span class="stage" data-i18n="st.inv">Inventory</span></p>
+          <p class="sum" data-i18n="r.ops.s">Led EMEA inventory strategy and the operating rhythm behind it.</p>
+          <div class="role-skills" data-for="ops"></div>
+          <button type="button" class="more" aria-expanded="false"><span class="lbl-show" data-i18n="ui.show">Show details</span><span class="lbl-hide" data-i18n="ui.hide">Hide details</span> <span class="ch">▾</span></button>
+          <div class="det"><ul>
+            <li data-i18n="r.ops.1">Led EMEA inventory strategy across a $8.9B portfolio, reducing excess inventory by 15% while maintaining service. Recognised with the Maxime Award.</li>
+            <li data-i18n="r.ops.2">Ran weekly Business Reviews for a 50-person team, surfacing risks early and driving corrective action.</li>
+          </ul></div>
+        </div>
+      </li>
+      <li class="role" id="r-collab" data-role="collab" data-stage="sup">
+        <div class="when" data-i18n="d.collab">Jul 2021 – Sep 2022</div>
+        <div class="what">
+          <h4>Senior Planner, Supply &amp; Inventory – Premium Collaborations</h4>
+          <p class="org">Nike EMEA <span class="stage" data-i18n="st.sup">Supply</span></p>
+          <p class="sum" data-i18n="r.collab.s">Planned premium collaborations and high-heat launches across EMEA.</p>
+          <div class="role-skills" data-for="collab"></div>
+          <button type="button" class="more" aria-expanded="false"><span class="lbl-show" data-i18n="ui.show">Show details</span><span class="lbl-hide" data-i18n="ui.hide">Hide details</span> <span class="ch">▾</span></button>
+          <div class="det"><ul>
+            <li data-i18n="r.collab.1">Turned commercial ambition into allocation and capacity decisions for Off-White and Travis Scott across EMEA, accelerating first-week sell-through.</li>
+            <li data-i18n="r.collab.2">Built an Excel template connected to SAP data, improving buy accuracy and cutting manual work.</li>
+          </ul></div>
+        </div>
+      </li>
+      <li class="role" id="r-conv" data-role="conv" data-stage="inv">
+        <div class="when" data-i18n="d.conv">Mar 2017 – Jul 2021</div>
+        <div class="what">
+          <h4>Inventory Management Specialist &amp; Interim Manager</h4>
+          <p class="org">Converse EMEA <span class="stage" data-i18n="st.log">Logistics</span> <span class="stage" data-i18n="st.inv">Inventory</span></p>
+          <p class="sum" data-i18n="r.conv.s">From intern to interim manager: inbound logistics first, then inventory operations.</p>
+          <div class="role-skills" data-for="conv"></div>
+          <button type="button" class="more" aria-expanded="false"><span class="lbl-show" data-i18n="ui.show">Show details</span><span class="lbl-hide" data-i18n="ui.hide">Hide details</span> <span class="ch">▾</span></button>
+          <div class="det"><ul>
+            <li data-i18n="r.conv.1">Led a 5-person team as interim manager across ~20M units and ~$800M revenue.</li>
+            <li data-i18n="r.conv.2">Drove the Read &amp; React program for Chuck Taylor, enabling short lead-time supply.</li>
+            <li data-i18n="r.conv.3">Built a coverage report adopted by 500+ EMEA users.</li>
+            <li data-i18n="r.conv.4">Earlier: Supply Chain Inbound Specialist (2017–18), owning EMEA inbound flow by sea and air and leading 3PL business reviews; started as Inventory Management Intern (2017).</li>
+          </ul></div>
+        </div>
+      </li>
+    </ol>
+
+    <h3 class="group" data-i18n="c.before">Before Nike</h3>
+    <ol class="tl">
+      <li class="role" id="r-sit" data-role="sit" data-stage="log">
+        <div class="when">2014</div>
+        <div class="what">
+          <h4>Business Analyst</h4>
+          <p class="org">SIT Logistics · Turin <span class="stage" data-i18n="st.log">Logistics</span></p>
+          <p class="sum" data-i18n="r.sit.s">Analysed logistics and service-quality performance to support operational decisions – my first link between data and decisions.</p>
+          <div class="role-skills" data-for="sit"></div>
+        </div>
+      </li>
+      <li class="role" id="r-jomc" data-role="jomc" data-stage="mfg">
+        <div class="when">2014</div>
+        <div class="what">
+          <h4>Production Engineer</h4>
+          <p class="org">JOMC Olsa · Haining, China <span class="stage" data-i18n="st.mfg">Manufacturing</span></p>
+          <p class="sum" data-i18n="r.jomc.s">Designed a new production department layout, later approved by BMW as a best-practice benchmark; improved takt and idle time.</p>
+          <div class="role-skills" data-for="jomc"></div>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="reveal">
+    <h2 data-i18n="s.title">Skills</h2>
+    <p class="intro" data-i18n="s.intro">Select a skill to see where I built it – the roles light up in Career.</p>
+    <div class="skill-grid" id="skill-grid"></div>
+    <h3 class="sub" data-i18n="s.tools">Tools &amp; languages</h3>
+    <ul class="chips static">
+      <li>Excel (advanced)</li><li>o9</li><li>Power BI</li><li>Tableau</li><li>SAP</li><li data-i18n="s.ai">Copilot &amp; AI tools</li>
+    </ul>
+    <ul class="chips static">
+      <li data-i18n="lg.it">Italian – native</li><li data-i18n="lg.en">English – fluent</li><li data-i18n="lg.es">Spanish – fluent</li><li data-i18n="lg.nl">Dutch – basic</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="reveal">
+    <h2 data-i18n="p.title">Built with AI</h2>
+
+    <article class="proj">
+      <div class="ph"><div class="logo op">OP</div><div><p class="eyebrow" data-i18n="p.op.eye">Planning automation</p><h3>EMEA OP DASHBOARD</h3></div></div>
+      <p data-i18n="p.op.p">Monthly plan reviews relied on manual exports and slides. I built an interactive, multi-season leadership view – so reviews start from decisions, not reporting.</p>
+      <div class="pills"><span data-i18n="p.op.t1">Multi-season view</span><span data-i18n="p.op.t2">Growth walk</span><span data-i18n="p.op.t3">Plan evolution</span><span data-i18n="p.op.t4">Slide-ready key messages</span></div>
+
+      <div class="shot">
+        <div class="dnav" role="tablist">
+          <b>OP DASHBOARD</b>
+          <button type="button" role="tab" data-v="exec">EXECUTIVE SUMMARY</button>
+          <button type="button" role="tab" data-v="multi" class="on">MULTI-SEASON VIEW</button>
+          <button type="button" role="tab" data-v="walk">GROWTH WALK</button>
+        </div>
+        <div class="filt">
+          <div>VERSION<i>Plan v2</i></div><div>COMPARE<i>vs Prior Plan</i></div><div>YEAR<i>Year 2</i></div><div>METRIC<i>Revenue</i></div><div>CHANNEL<i>All</i></div><div>CATEGORY<i>(All)</i></div>
+        </div>
+        <div class="dbody">
+          <!-- MULTI-SEASON -->
+          <div class="dview on" id="dv-multi">
+            <div class="dt">MULTI-SEASON VIEW</div>
+            <div class="dh">YEAR 2 | TOTAL REVENUE % VS LY: S1 TO S10</div>
+            <div class="ds">Low point S7 at −12.4% vs LY; growth returns from S9.</div>
+            <div class="dgrid">
+              <div class="scroll"><svg viewBox="0 0 520 210" class="chart" role="img" aria-label="Illustrative multi-season chart">
+                <rect x="40" y="14" width="150" height="10" fill="#9a9a9a"/><text x="115" y="22" font-size="7" fill="#fff" text-anchor="middle" font-weight="700">ACTUALS</text>
+                <rect x="194" y="14" width="246" height="10" fill="#111"/><text x="317" y="22" font-size="7" fill="#fff" text-anchor="middle" font-weight="700">FORECAST</text>
+                <rect x="444" y="14" width="66" height="10" fill="#e02020"/><text x="477" y="22" font-size="7" fill="#fff" text-anchor="middle" font-weight="700">YEAR TOTALS</text>
+                <rect x="40" y="28" width="150" height="152" fill="#f0f0f0"/><rect x="444" y="28" width="66" height="152" fill="#fff1e8" stroke="#e02020" stroke-opacity=".3" stroke-dasharray="3"/>
+                <g stroke="#e6e6e6"><line x1="40" x2="510" y1="40" y2="40"/><line x1="40" x2="510" y1="75" y2="75"/><line x1="40" x2="510" y1="145" y2="145"/></g>
+                <line x1="40" x2="510" y1="110" y2="110" stroke="#999"/>
+                <g font-size="7" fill="#666" text-anchor="end"><text x="35" y="42">+20%</text><text x="35" y="77">+10%</text><text x="35" y="112">0%</text><text x="35" y="147">−10%</text></g>
+                <path d="M60,118 C80,125 90,130 100,128 C115,40 125,50 140,62 C160,90 170,100 180,105 C200,140 210,150 220,147 C240,115 250,112 260,112 C280,145 290,158 300,158 C320,145 330,136 340,134 C360,120 370,112 380,108 C400,90 410,80 420,72" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="4 3"/>
+                <path d="M60,118 C80,125 90,130 100,128 C115,40 125,50 140,62 C160,90 170,100 180,105 C200,140 210,150 220,147 C240,110 250,108 260,108 C280,140 290,153 300,153 C320,140 330,130 340,128 C360,115 370,106 380,102 C400,80 410,70 420,60" fill="none" stroke="#e02020" stroke-width="2.2"/>
+                <g fill="#e02020"><circle cx="60" cy="118" r="2.5"/><circle cx="100" cy="128" r="2.5"/><circle cx="140" cy="62" r="2.5"/><circle cx="180" cy="105" r="2.5"/><circle cx="220" cy="147" r="2.5"/><circle cx="260" cy="108" r="2.5"/><circle cx="300" cy="153" r="2.5"/><circle cx="340" cy="128" r="2.5"/><circle cx="380" cy="102" r="2.5"/><circle cx="420" cy="60" r="2.5"/></g>
+                <g font-size="7.5" font-weight="700" text-anchor="middle" fill="#111"><text x="60" y="112">−2.1%</text><text x="100" y="141">−5.4%</text><text x="140" y="55">+14.2%</text><text x="180" y="98">+1.6%</text><text x="220" y="160">−10.6%</text><text x="260" y="101">+0.5%</text><text x="300" y="166">−12.4%</text><text x="340" y="121">−5.0%</text><text x="380" y="95">+2.3%</text><text x="420" y="53">+14.8%</text></g>
+                <circle cx="462" cy="128" r="3" fill="#bbb"/><text x="462" y="121" font-size="7.5" font-weight="700" text-anchor="middle" fill="#111">−4.8%</text>
+                <circle cx="492" cy="104" r="3" fill="#bbb"/><text x="492" y="97" font-size="7.5" font-weight="700" text-anchor="middle" fill="#111">+1.9%</text>
+                <g font-size="7.5" font-weight="700" text-anchor="middle" fill="#111"><text x="60" y="194">S1</text><text x="100" y="194">S2</text><text x="140" y="194">S3</text><text x="180" y="194">S4</text><text x="220" y="194">S5</text><text x="260" y="194">S6</text><text x="300" y="194">S7</text><text x="340" y="194">S8</text><text x="380" y="194">S9</text><text x="420" y="194">S10</text><text x="462" y="194" fill="#e02020">YR 1</text><text x="492" y="194" fill="#e02020">YR 2</text></g>
+                <g font-size="7"><line x1="400" x2="412" y1="34" y2="34" stroke="#e02020" stroke-width="2"/><text x="415" y="36" fill="#111">Plan v2</text><line x1="448" x2="460" y1="34" y2="34" stroke="#888" stroke-dasharray="3 2"/><text x="463" y="36" fill="#111">Prior plan</text></g>
+              </svg></div>
+              <div class="km"><h4>KEY MESSAGES</h4><ol>
+                <li>Low point S7 at −12.4% vs LY; growth returns from S9.</li>
+                <li>Year 2 lands at +1.9% vs LY, driven by the tournament season.</li>
+                <li>Direct: −6.2% → +9.8% across the rolling seasons.</li>
+                <li>Partners: −3.1% → +18.5% vs LY.</li>
+              </ol></div>
+            </div>
+            <div class="scroll"><table>
+              <tr><th>CHANNEL</th><th>YEAR $</th><th>vs LY</th><th>S7 $</th><th>vs LY</th><th>S8 $</th><th>vs LY</th></tr>
+              <tr class="t"><td>Direct total</td><td>$120M</td><td class="r">−4.2%</td><td>$31M</td><td class="r">−9.8%</td><td>$28M</td><td class="g">+2.1%</td></tr>
+              <tr><td>Direct 1</td><td>$64M</td><td class="r">−6.0%</td><td>$17M</td><td class="r">−12.1%</td><td>$15M</td><td class="g">+3.4%</td></tr>
+              <tr class="t"><td>Partners total</td><td>$410M</td><td class="g">+3.5%</td><td>$92M</td><td class="r">−13.0%</td><td>$104M</td><td class="g">+6.7%</td></tr>
+            </table></div>
+          </div>
+
+          <!-- GROWTH WALK -->
+          <div class="dview" id="dv-walk">
+            <div class="dt">GROWTH WALK</div>
+            <div class="dh" id="walk-title"></div>
+            <div class="ds" id="walk-sub"></div>
+            <div class="wtoggle" role="group" aria-label="Walk comparison">
+              <span>WALK</span>
+              <button type="button" data-walk="ly" class="on">vs LY</button>
+              <button type="button" data-walk="pp">vs Prior Plan</button>
+            </div>
+            <div class="wkpis" id="walk-kpis"></div>
+            <div class="dgrid">
+              <div class="scroll"><svg id="walk-svg" viewBox="0 0 640 260" class="chart wide" role="img" aria-label="Illustrative growth walk"></svg></div>
+              <div class="km"><h4>KEY MESSAGES</h4><ol id="walk-msgs"></ol></div>
+            </div>
+          </div>
+
+          <!-- EXEC SUMMARY -->
+          <div class="dview" id="dv-exec">
+            <div class="dt">EXECUTIVE SUMMARY</div>
+            <div class="dh">YEAR 2 | PLAN V2 VS PRIOR PLAN</div>
+            <div class="kp">
+              <div><small>Revenue vs Target</small><b class="g">+2.4%</b></div>
+              <div><small>Revenue vs LY</small><b class="r">−6.0%</b></div>
+              <div><small>vs Prior Plan</small><b class="r">−1.1%</b></div>
+              <div><small>Margin vs Target</small><b class="g">+0.6 pt</b></div>
+            </div>
+            <ul class="ro">
+              <li><span class="g">▲</span>Tournament demand above plan – upside if capacity is secured early<b>+x.x</b></li>
+              <li><span class="g">▲</span>New team assets launching in-season<b>+x.x</b></li>
+              <li><span class="r">▼</span>Partner cutting future orders<b>−x.x</b></li>
+              <li><span class="r">▼</span>Late deliveries shifting revenue to next season<b>−x.x</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="disc" data-i18n="p.disc">Illustrative recreation – invented names, seasons and numbers. No company data.</p>
+    </article>
+
+    <article class="proj">
+      <div class="ph"><img class="logo" src="img/vocab-logo.png" alt="" width="48" height="48" /><div><p class="eyebrow" data-i18n="p.v.eye">Built end to end · personal project</p><h3>VOCABULIST</h3></div></div>
+      <p data-i18n="p.v.p">The app I needed to learn Dutch: 5,000 validated words, adaptive difficulty, irregular verbs, progress tracking and medals – with a way for learners to report translation issues.</p>
+      <div class="pills"><span data-i18n="p.v.t1">Gamified learning</span><span data-i18n="p.v.t2">Adaptive difficulty</span><span data-i18n="p.v.t3">Irregular verbs</span><span data-i18n="p.v.t4">Progress &amp; medals</span></div>
+      <img class="vimg" src="img/vocabulist.jpg" alt="Vocabulist screens: translate the word, instant feedback, master words, results, progress and medals" />
+      <a class="btn" href="https://dutch-vocab-game.vercel.app/" target="_blank" rel="noopener" data-i18n="p.v.cta">Try Vocabulist →</a>
+    </article>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="reveal">
+    <h2 data-i18n="e.title">Education</h2>
+    <div class="cards">
+      <article class="card"><span class="year">2017</span><h4>MSc Industrial Production &amp; Technological Innovation Engineering</h4><p>Politecnico di Torino · Turin</p><span class="tag" data-i18n="e.full">Full marks</span></article>
+      <article class="card"><span class="year">2016</span><h4>Master in Business Administration &amp; Industrial Production Systems</h4><p>UIC Barcelona · Barcelona</p></article>
+      <article class="card"><span class="year">2015</span><h4>BSc Industrial Production Engineering</h4><p>Politecnico di Torino · Turin</p></article>
+      <article class="card"><span class="year">2014</span><h4>Higher Certificate in Business</h4><p>Athlone Institute of Technology · Ireland</p></article>
+    </div>
+  </section>
+
+  <!-- BEYOND -->
+  <section id="beyond" class="reveal">
+    <h2 data-i18n="b.title">Beyond the desk</h2>
+    <div class="cards three">
+      <article class="card"><span class="ico">🏃</span><h4 data-i18n="b.1.t">Marathon</h4><p class="stat">Paris 2022 · 3h 30min</p><p data-i18n="b.1.p">Pacing, planning, and not quitting when it gets hard.</p></article>
+      <article class="card"><span class="ico">🏆</span><h4 data-i18n="b.2.t">Futsal captain</h4><p class="stat" data-i18n="b.2.s">Champion among 120 teams</p><p data-i18n="b.2.p">Competitive, team-first, always looking for the winning play.</p></article>
+      <article class="card"><span class="ico">♟️</span><h4 data-i18n="b.3.t">Chess</h4><p class="stat">1700 ELO</p><p data-i18n="b.3.p">Patience, long-term thinking and the cost of reactive decisions.</p></article>
+      <article class="card"><span class="ico">🏄</span><h4>Surf</h4><p class="stat" data-i18n="b.4.s">Reading waves, adapting fast</p><p data-i18n="b.4.p">Reading unpredictable conditions and reacting in real time – not unlike volatile markets.</p></article>
+      <article class="card"><span class="ico">🎸</span><h4 data-i18n="b.5.t">Guitar</h4><p class="stat" data-i18n="b.5.s">Creative outlet</p><p data-i18n="b.5.p">Structure and creativity in equal measure.</p></article>
+      <article class="card"><span class="ico">🤖</span><h4 data-i18n="b.6.t">AI builder</h4><p class="stat" data-i18n="b.6.s">Macros · agents · apps · this website</p><p data-i18n="b.6.p">Not a developer by trade, but building with AI every week. Curiosity is the only requirement.</p></article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact reveal">
+    <h2 data-i18n="ct.title">Let's talk</h2>
+    <p data-i18n="ct.p">Open to conversations about business planning, S&amp;OP and AI in planning.</p>
+    <div class="cta center">
+      <a class="btn primary" href="mailto:saracco249@gmail.com">saracco249@gmail.com</a>
+      <a class="btn" href="tel:+31615594903">+31 615 594 903</a>
+      <a class="btn" href="https://www.linkedin.com/in/giorgio-saracco-284308b8/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="btn" href="cv.pdf" download data-i18n="cta.cv">Download CV</a>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Giorgio Saracco · <a href="#projects" data-i18n="f.built">Designed and built with AI</a></footer>
+<script src="script.js?v=3"></script>
 </body>
 </html>

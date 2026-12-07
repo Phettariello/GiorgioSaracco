@@ -1,14 +1,14 @@
 # Giorgio Saracco – Digital CV
 
-Personal CV website, hosted on GitHub Pages: https://phettariello.github.io/GiorgioSaracco/
+Live site: https://phettariello.github.io/GiorgioSaracco/
 
 | File | Purpose |
 |---|---|
-| `index.html` | Content (English text is the source) |
+| `index.html` | Content (English is the source text) |
 | `styles.css` | Layout, light/dark themes |
-| `script.js` | Translations (IT, ES), theme, menu, Details toggles, dashboard tabs |
-| `img/` | Profile photo and Vocabulist screenshots |
-| `cv.pdf` | Downloadable CV |
+| `script.js` | Skills ⇄ roles mapping, IT/ES translations, theme, menu, details, dashboard mock-up |
+| `img/` | Photo, Vocabulist logo and screenshots |
+| `cv.pdf` | Downloadable CV (keep the existing one in the repo) |
 
-**To update text:** change it in `index.html` (English) and the same key in `script.js` (IT/ES).
-**Vocabulist screenshots:** `img/vocab-home.jpg`, `img/vocab-play.jpg`, `img/vocab-verbs.jpg` – missing files are hidden automatically.
+**Edit skills:** change the `SKILLS` list at the top of `script.js` – role chips and the Skills section update together.
+**After each upload:** bump `?v=3` in `index.html` (e.g. `?v=4`) so browsers load the new CSS/JS.
