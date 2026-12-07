@@ -10,7 +10,7 @@
   <meta property="og:image" content="https://phettariello.github.io/GiorgioSaracco/img/photo.jpg" />
   <meta property="og:type" content="website" />
   <link rel="icon" href="img/photo.jpg" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
   <script>
     (function(){try{var t=localStorage.getItem('gs-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   </script>
@@ -57,34 +57,34 @@
   <section id="journey" class="reveal">
     <h2 data-i18n="j.title">End to end, step by step</h2>
     <p class="intro" data-i18n="j.intro">I'm a Business Planning leader with 10 years across Nike and Converse, spanning logistics, inventory, strategic operations, supply planning and business planning. I bring an end-to-end perspective and turn complex Sport and Marketplace inputs into clear plans, decisions and stories.</p>
-    <ol class="chain">
-      <li data-stage="mfg"><span class="dot"></span><b data-i18n="st.mfg">Manufacturing</b><small>JOMC Olsa</small></li>
-      <li data-stage="log"><span class="dot"></span><b data-i18n="st.log">Logistics</b><small>SIT · Converse</small></li>
-      <li data-stage="inv"><span class="dot"></span><b data-i18n="st.inv">Inventory</b><small>Converse</small></li>
-      <li data-stage="sup"><span class="dot"></span><b data-i18n="st.sup">Supply</b><small>Nike</small></li>
-      <li data-stage="ops"><span class="dot"></span><b data-i18n="st.ops">Strategic Ops</b><small>Nike</small></li>
-      <li data-stage="bp" class="now"><span class="dot"></span><b data-i18n="st.bp">Business Planning</b><small>Nike</small></li>
-      <li class="next"><span class="dot"></span><b data-i18n="st.next">Next</b><small data-i18n="st.nextsub">Closer to the consumer and the marketplace</small></li>
+    <p class="hint" data-i18n="j.hint">Click a step to see the key wins.</p>
+    <ol class="chain" role="tablist" aria-label="Career value chain">
+      <li><button type="button" role="tab" data-stage="mfg"><span class="dot"></span><b data-i18n="st.mfg">Manufacturing</b><small>JOMC Olsa</small></button></li>
+      <li><button type="button" role="tab" data-stage="log"><span class="dot"></span><b data-i18n="st.log">Logistics</b><small>SIT · Converse</small></button></li>
+      <li><button type="button" role="tab" data-stage="inv"><span class="dot"></span><b data-i18n="st.inv">Inventory</b><small>Converse</small></button></li>
+      <li><button type="button" role="tab" data-stage="sup"><span class="dot"></span><b data-i18n="st.sup">Supply</b><small>Nike</small></button></li>
+      <li><button type="button" role="tab" data-stage="ops"><span class="dot"></span><b data-i18n="st.ops">Strategic Ops</b><small>Nike</small></button></li>
+      <li class="now"><button type="button" role="tab" data-stage="bp"><span class="dot"></span><b data-i18n="st.bp">Business Planning</b><small>Nike</small></button></li>
+      <li class="next"><button type="button" role="tab" data-stage="next"><span class="dot"></span><b data-i18n="st.next">Next</b><small data-i18n="st.nextsub">Closer to the consumer and the marketplace</small></button></li>
     </ol>
-    <div class="cols">
-      <div class="card">
-        <p class="eyebrow" data-i18n="j.learned">What I've learned</p>
-        <ul class="plain">
-          <li><b data-i18n="l.1.t">Inventory health &amp; closeout</b><span data-i18n="l.1.p">Steered $8.9B of inventory and the closeout forecast for factory stores and Finance.</span></li>
-          <li><b data-i18n="l.2.t">The whole chain</b><span data-i18n="l.2.p">I know how product, supply, inventory and capacity land on profitability.</span></li>
-          <li><b data-i18n="l.3.t">From reporting to decisions</b><span data-i18n="l.3.p">I run reviews that end in decisions, owners and follow-through.</span></li>
-          <li><b data-i18n="l.4.t">Scalable tools</b><span data-i18n="l.4.p">Built planning tools adopted by 40+ planners and 500+ users.</span></li>
-          <li><b data-i18n="l.5.t">Alignment without authority</b><span data-i18n="l.5.p">Bringing Sport, Marketplace and Global teams onto one plan.</span></li>
-        </ul>
+    <div class="stage-panel" id="stage-panel" role="tabpanel" aria-live="polite">
+      <button type="button" class="sp-nav prev" aria-label="Previous step">‹</button>
+      <div class="sp-body">
+        <p class="eyebrow" id="sp-meta"></p>
+        <h3 id="sp-title"></h3>
+        <ul class="wins" id="sp-wins"></ul>
+        <a href="#career" class="sp-link" id="sp-link"></a>
       </div>
-      <div class="card accent">
-        <p class="eyebrow" data-i18n="j.next">Where I'm focusing next</p>
-        <ul class="plain">
-          <li><b data-i18n="n.1.t">Closer to the marketplace</b><span data-i18n="n.1.p">Consumer, partner and assortment decisions.</span></li>
-          <li><b data-i18n="n.2.t">In-season trading</b><span data-i18n="n.2.p">Reading performance early and making investment trade-offs.</span></li>
-          <li><b data-i18n="n.3.t">Portfolio ownership</b><span data-i18n="n.3.p">Owning outcomes, from fact base to decision and follow-through.</span></li>
-        </ul>
-      </div>
+      <button type="button" class="sp-nav next" aria-label="Next step">›</button>
+    </div>
+
+    <h3 class="sub" data-i18n="j.learned">What I've learned</h3>
+    <div class="learned">
+      <article><span class="ico">📦</span><b data-i18n="l.1.t">Inventory health &amp; closeout</b><span data-i18n="l.1.p">Steering inventory and the closeout plan together with factory stores and Finance.</span></article>
+      <article><span class="ico">🔗</span><b data-i18n="l.2.t">The whole chain</b><span data-i18n="l.2.p">How product, supply, inventory and capacity land on profitability.</span></article>
+      <article><span class="ico">🎯</span><b data-i18n="l.3.t">From reporting to decisions</b><span data-i18n="l.3.p">Reviews that end in decisions, owners and follow-through.</span></article>
+      <article><span class="ico">🛠️</span><b data-i18n="l.4.t">Tools that scale</b><span data-i18n="l.4.p">Building planning tools that teams actually adopt.</span></article>
+      <article><span class="ico">🤝</span><b data-i18n="l.5.t">Alignment without authority</b><span data-i18n="l.5.p">Sport, Marketplace and Global teams on one plan.</span></article>
     </div>
   </section>
 
@@ -92,11 +92,11 @@
   <section id="how" class="reveal">
     <h2 data-i18n="h.title">How I work</h2>
     <div class="cards five">
-      <article class="card"><span class="ico">⚽</span><h4 data-i18n="h.1.t">Business expertise</h4><p data-i18n="h.1.p">Deep understanding of Global Football and the end-to-end business, connecting Sport, Marketplace and supply perspectives.</p></article>
-      <article class="card"><span class="ico">🤝</span><h4 data-i18n="h.2.t">Connector &amp; collaborator</h4><p data-i18n="h.2.p">Builds trust across functions, brings the right people together and values different perspectives.</p></article>
-      <article class="card"><span class="ico">🧩</span><h4 data-i18n="h.3.t">Problem solver</h4><p data-i18n="h.3.p">Simplifies complexity, spots gaps early and turns ambiguity into clear, actionable solutions.</p></article>
-      <article class="card"><span class="ico">🎯</span><h4 data-i18n="h.4.t">Results &amp; ownership</h4><p data-i18n="h.4.p">Moves quickly, takes accountability and drives complex priorities forward across teams.</p></article>
-      <article class="card"><span class="ico">🤖</span><h4 data-i18n="h.5.t">Innovation &amp; AI mindset</h4><p data-i18n="h.5.p">Turns AI, automation and new tools into practical ways of working – and helps others build the same capability.</p></article>
+      <article class="card first"><span class="ico">🤖</span><h4 data-i18n="h.1.t">Innovation &amp; AI mindset</h4><p data-i18n="h.1.p">Turns AI, automation and new tools into practical ways of working – less manual work, faster insight – and helps others build the same capability.</p></article>
+      <article class="card"><span class="ico">⚽</span><h4 data-i18n="h.2.t">Knows the business</h4><p data-i18n="h.2.p">Deep understanding of Global Football end to end – Sport, Marketplace, supply and licensed partners – and the network to activate the right solution.</p></article>
+      <article class="card"><span class="ico">🧩</span><h4 data-i18n="h.3.t">Problem solver</h4><p data-i18n="h.3.p">Understands the problem before jumping to solutions, spots gaps early and turns ambiguity into clear actions.</p></article>
+      <article class="card"><span class="ico">🏁</span><h4 data-i18n="h.4.t">Results &amp; ownership</h4><p data-i18n="h.4.p">Moves quickly, takes accountability and drives complex priorities to results across EMEA and Global.</p></article>
+      <article class="card"><span class="ico">🤝</span><h4 data-i18n="h.5.t">Connector &amp; collaborator</h4><p data-i18n="h.5.p">Fosters teamwork, values different points of view and brings the right partners together to move work forward.</p></article>
     </div>
   </section>
 
@@ -136,9 +136,10 @@
           <button type="button" class="more" aria-expanded="false"><span class="lbl-show" data-i18n="ui.show">Show details</span><span class="lbl-hide" data-i18n="ui.hide">Hide details</span> <span class="ch">▾</span></button>
           <div class="det"><ul>
             <li data-i18n="r.ftbl.1">Consolidated Consumer Planning, Merchandising, Sales and Operations insights into recommendations on inventory health, capacity allocation and product readiness.</li>
-            <li data-i18n="r.ftbl.2">Owned supply for a responsive club-jersey program: aligned club teams with Global Operations to secure capacity, cut delivery lead time by 4 months and enable in-season replenishment.</li>
+            <li data-i18n="r.ftbl.2">Owned supply for a responsive club-jersey program: aligned clubs with Global Operations to secure capacity, cut delivery lead time by 4 months and enable in-season replenishment – including the response for PSG after their Champions League win.</li>
             <li data-i18n="r.ftbl.3">Shaped Global Football apparel supply around World Cup, Champions League and domestic leagues, across 8 major clubs.</li>
-            <li data-i18n="r.ftbl.4">Developed a Buy Sign-Off Report used by 40+ planners to reduce overbuying and speed up decisions; coached and mentored supply planners.</li>
+            <li data-i18n="r.ftbl.4">Planned licensed supply and inventory with Global teams for partners such as PSG and FFF, and improved delivery timing for Inter and NFF.</li>
+            <li data-i18n="r.ftbl.5">Developed a Buy Sign-Off Report used by 40+ planners to reduce overbuying and speed up decisions; coached and mentored supply planners.</li>
           </ul></div>
         </div>
       </li>
@@ -214,18 +215,27 @@
     </ol>
   </section>
 
-  <!-- SKILLS -->
+  <!-- SKILLS + TOOLKIT -->
   <section id="skills" class="reveal">
     <h2 data-i18n="s.title">Skills</h2>
     <p class="intro" data-i18n="s.intro">Select a skill to see where I built it – the roles light up in Career.</p>
     <div class="skill-grid" id="skill-grid"></div>
-    <h3 class="sub" data-i18n="s.tools">Tools &amp; languages</h3>
-    <ul class="chips static">
-      <li>Excel (advanced)</li><li>o9 Demand Planning</li><li>SAP</li><li>Tableau</li><li>Power BI</li><li>SQL</li><li data-i18n="s.ai">Copilot &amp; AI tools</li>
-    </ul>
-    <ul class="chips static">
-      <li data-i18n="lg.it">Italian – native</li><li data-i18n="lg.en">English – fluent</li><li data-i18n="lg.es">Spanish – fluent</li><li data-i18n="lg.nl">Dutch – basic</li>
-    </ul>
+
+    <h3 class="sub" data-i18n="s.toolkit">Toolkit</h3>
+    <div class="toolkit">
+      <div class="tgroup plan"><p class="tg-title" data-i18n="tk.plan">Planning &amp; ERP</p><ul><li>o9 Demand Planning</li><li>SAP</li><li data-i18n="tk.excel">Excel (advanced, macros)</li></ul></div>
+      <div class="tgroup data"><p class="tg-title" data-i18n="tk.data">Data &amp; BI</p><ul><li>Power BI</li><li>Tableau</li><li>SQL</li><li>Python</li></ul></div>
+      <div class="tgroup ai"><p class="tg-title" data-i18n="tk.ai">AI</p><ul><li>Microsoft Copilot</li><li>Copilot Studio</li><li>Claude</li></ul></div>
+      <div class="tgroup build"><p class="tg-title" data-i18n="tk.build">Build &amp; ship</p><ul><li>GitHub</li><li>VS Code</li><li>Cursor</li><li>HTML · CSS · JavaScript</li><li>Flutter / Dart</li><li>Vercel</li><li>GitHub Pages</li></ul></div>
+    </div>
+
+    <h3 class="sub" data-i18n="s.langs">Languages</h3>
+    <div class="langs">
+      <div class="lg"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#009246"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#CE2B37"/></svg><b data-i18n="lg.it">Italian</b><span class="lvl" data-i18n="lv.native">Native</span></div>
+      <div class="lg"><svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="7"/></svg><b data-i18n="lg.en">English</b><span class="lvl" data-i18n="lv.fluent">Fluent</span></div>
+      <div class="lg"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#AA151B"/><rect y=".5" width="3" height="1" fill="#F1BF00"/></svg><b data-i18n="lg.es">Spanish</b><span class="lvl" data-i18n="lv.fluent">Fluent</span></div>
+      <div class="lg"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="3" height="2" fill="#21468B"/><rect width="3" height="1.333" fill="#fff"/><rect width="3" height=".667" fill="#AE1C28"/></svg><b data-i18n="lg.nl">Dutch</b><span class="lvl">B1</span></div>
+    </div>
   </section>
 
   <!-- PROJECTS -->
@@ -379,6 +389,6 @@
 </main>
 
 <footer>© <span id="year"></span> Giorgio Saracco · <a href="#projects" data-i18n="f.built">Designed and built with AI</a></footer>
-<script src="script.js?v=4"></script>
+<script src="script.js?v=5"></script>
 </body>
 </html>
