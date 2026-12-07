@@ -6,9 +6,9 @@ Live site: https://phettariello.github.io/GiorgioSaracco/
 |---|---|
 | `index.html` | Content (English is the source text) |
 | `styles.css` | Layout, light/dark themes |
-| `script.js` | Skills ⇄ roles mapping, IT/ES translations, theme, menu, details, dashboard mock-up |
-| `img/` | Photo, Vocabulist logo and screenshots |
-| `cv.pdf` | Downloadable CV (keep the existing one in the repo) |
+| `script.js` | Skills ⇄ roles mapping, IT/ES translations, theme, menu, details, gallery, dashboard mock-up |
+| `img/` | Photo, Vocabulist logo + screenshots |
+| `cv.pdf` | Downloadable CV |
 
-**Edit skills:** change the `SKILLS` list at the top of `script.js` – role chips and the Skills section update together.
-**After each upload:** bump `?v=3` in `index.html` (e.g. `?v=4`) so browsers load the new CSS/JS.
+**Edit skills:** change `SKILLS` at the top of `script.js`.
+**After each upload:** bump `?v=4` in `index.html` so browsers load the new CSS/JS.
