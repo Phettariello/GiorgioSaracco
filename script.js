@@ -4,25 +4,25 @@
   /* =========================================================
      1. DATA – edit here
      ========================================================= */
-  // Skills ⇄ roles
   var ROLES = { bp: 'Business Planning', ftbl: 'Football Supply', ops: 'Strategic Ops', collab: 'Premium Collabs', conv: 'Converse', sit: 'SIT Logistics', jomc: 'JOMC Olsa' };
   var ROLE_ORDER = ['bp', 'ftbl', 'ops', 'collab', 'conv', 'sit', 'jomc'];
+  var MAX_CHIPS = 3; // skills shown per role before "+N"
+
+  // Skills ⇄ roles (order = order on the site)
   var SKILLS = [
-    { k: 'bplan',   roles: ['bp'] },
-    { k: 'inv',     roles: ['conv', 'ops', 'ftbl'] },
-    { k: 'fcst',    roles: ['ops', 'ftbl', 'bp'] },
-    { k: 'comm',    roles: ['collab', 'bp'] },
-    { k: 'strat',   roles: ['ops'] },
-    { k: 'stake',   roles: ['conv', 'collab', 'ops', 'ftbl', 'bp'] },
-    { k: 'change',  roles: ['ops', 'ftbl', 'bp'] },
-    { k: 'prio',    roles: ['ftbl', 'bp'] },
-    { k: 'pm',      roles: ['conv', 'ftbl'] },
-    { k: 'ai',      roles: ['ftbl', 'bp'], extra: 'Vocabulist' },
-    { k: 'process', roles: ['jomc'] },
-    { k: 'log',     roles: ['sit', 'conv'] }
+    { k: 'ai',     roles: ['ftbl', 'bp'], extra: 'Vocabulist' },
+    { k: 'bpf',    roles: ['ops', 'ftbl', 'bp'] },
+    { k: 'sup',    roles: ['conv', 'collab', 'ops', 'ftbl'] },
+    { k: 'opslog', roles: ['jomc', 'sit', 'conv'] },
+    { k: 'strat',  roles: ['ops', 'bp'] },
+    { k: 'comm',   roles: ['collab', 'ftbl', 'bp'] },
+    { k: 'resp',   roles: ['conv', 'collab', 'ftbl'] },
+    { k: 'proc',   roles: ['jomc', 'conv', 'collab', 'ftbl', 'bp'] },
+    { k: 'stake',  roles: ['ops', 'ftbl', 'bp'] },
+    { k: 'coach',  roles: ['conv', 'ops', 'ftbl'] }
   ];
 
-  // Value chain: key wins per stage (en / it / es)
+  // Value chain: key wins per stage
   var STAGE_ORDER = ['mfg', 'log', 'inv', 'sup', 'ops', 'bp', 'next'];
   var STAGES = {
     mfg: { role: 'r-jomc', meta: 'JOMC Olsa · 2014',
@@ -33,14 +33,14 @@
       en: ['Analysed logistics and service-quality performance to support operational decisions', 'Owned Converse EMEA inbound flow by sea and air', 'Led business reviews with 3PL partners'],
       it: ['Ho analizzato le performance logistiche e di qualità del servizio per supportare le decisioni operative', 'Responsabile del flusso inbound Converse EMEA via nave e via aerea', 'Ho guidato le business review con i partner 3PL'],
       es: ['Analicé el rendimiento logístico y la calidad del servicio para apoyar decisiones operativas', 'Responsable del flujo inbound de Converse EMEA por mar y aire', 'Lideré las business reviews con los partners 3PL'] },
-    inv: { role: 'r-conv', meta: 'Converse EMEA · 2018–2021',
-      en: ['Interim manager of a 5-person team: ~20M units, ~$800M revenue', 'Read &amp; React for Chuck Taylor: short lead-time supply that captured extra demand', 'Coverage report adopted by 500+ people across EMEA'],
-      it: ['Interim manager di un team di 5 persone: ~20M di unità, ~$800M di ricavi', 'Read &amp; React per Chuck Taylor: supply a lead time ridotto che ha catturato domanda aggiuntiva', 'Coverage report adottato da oltre 500 persone in EMEA'],
-      es: ['Manager interino de un equipo de 5 personas: ~20M de unidades, ~800 M$ de ingresos', 'Read &amp; React para Chuck Taylor: supply con lead time corto que captó demanda adicional', 'Informe de cobertura adoptado por más de 500 personas en EMEA'] },
-    sup: { role: 'r-ftbl', meta: 'Nike EMEA · Premium Collabs &amp; Football · 2021–2026',
-      en: ['Off-White and Travis Scott launches: full market coverage and faster first-week sell-through', 'Responsive club-jersey program: delivery lead time cut by 4 months', 'In-season jersey response for PSG after their Champions League win', 'Licensed supply for PSG and FFF; better delivery timing for Inter and NFF'],
-      it: ['Lanci Off-White e Travis Scott: copertura completa del mercato e sell-through più rapido nella prima settimana', 'Programma responsive di maglie dei club: lead time di consegna ridotto di 4 mesi', 'Risposta in stagione sulle maglie del PSG dopo la vittoria in Champions League', 'Supply licensed per PSG e FFF; tempi di consegna migliori per Inter e NFF'],
-      es: ['Lanzamientos de Off-White y Travis Scott: cobertura total del mercado y sell-through más rápido en la primera semana', 'Programa responsive de camisetas de clubes: lead time de entrega reducido en 4 meses', 'Respuesta en temporada con las camisetas del PSG tras ganar la Champions League', 'Supply licensed para PSG y FFF; mejores plazos de entrega para Inter y NFF'] },
+    inv: { role: 'r-conv', meta: 'Converse · Nike EMEA · 2018–2026',
+      en: ['Interim manager of a 5-person team: ~20M units, ~$800M revenue', 'Read &amp; React for Chuck Taylor: short lead-time supply that captured extra demand', 'Coverage report adopted by 500+ people across EMEA', 'At Nike: inventory health for Premium Collabs and Football – Buy Sign-Off Report used by 40+ planners'],
+      it: ['Interim manager di un team di 5 persone: ~20M di unità, ~$800M di ricavi', 'Read &amp; React per Chuck Taylor: supply a lead time ridotto che ha catturato domanda aggiuntiva', 'Coverage report adottato da oltre 500 persone in EMEA', 'In Nike: salute dell\u2019inventario per Premium Collabs e Football – Buy Sign-Off Report usato da oltre 40 planner'],
+      es: ['Manager interino de un equipo de 5 personas: ~20M de unidades, ~800 M$ de ingresos', 'Read &amp; React para Chuck Taylor: supply con lead time corto que captó demanda adicional', 'Informe de cobertura adoptado por más de 500 personas en EMEA', 'En Nike: salud del inventario para Premium Collabs y Football – Buy Sign-Off Report usado por más de 40 planners'] },
+    sup: { role: 'r-ftbl', meta: 'Converse · Nike EMEA · 2019–2026',
+      en: ['At Converse: global buy initiative to optimise factory capacity and cut surcharges', 'Off-White and Travis Scott launches: full market coverage and faster first-week sell-through', 'Responsive club-jersey program: delivery lead time cut by 4 months', 'In-season jersey response for PSG after their Champions League win', 'Licensed supply for PSG and FFF; better delivery timing for Inter and NFF'],
+      it: ['In Converse: iniziativa globale sugli acquisti per ottimizzare la capacità produttiva e ridurre i sovrapprezzi', 'Lanci Off-White e Travis Scott: copertura completa del mercato e sell-through più rapido nella prima settimana', 'Programma responsive di maglie dei club: lead time di consegna ridotto di 4 mesi', 'Risposta in stagione sulle maglie del PSG dopo la vittoria in Champions League', 'Supply licensed per PSG e FFF; tempi di consegna migliori per Inter e NFF'],
+      es: ['En Converse: iniciativa global de compras para optimizar la capacidad de fábrica y reducir recargos', 'Lanzamientos de Off-White y Travis Scott: cobertura total del mercado y sell-through más rápido en la primera semana', 'Programa responsive de camisetas de clubes: lead time de entrega reducido en 4 meses', 'Respuesta en temporada con las camisetas del PSG tras ganar la Champions League', 'Supply licensed para PSG y FFF; mejores plazos de entrega para Inter y NFF'] },
     ops: { role: 'r-ops', meta: 'Nike EMEA · 2022–2023',
       en: ['Owned the closeout forecast for factory stores and Finance', 'EMEA inventory strategy across $8.9B: 17.5 weeks-of-supply target, overstock down 15%', 'Maxime Award; team scored 97% on Empowerment'],
       it: ['Responsabile del forecast di closeout per i factory store e Finance', 'Strategia di inventario EMEA su $8,9 mld: target di 17,5 settimane di copertura, overstock −15%', 'Maxime Award; il team ha ottenuto il 97% sull\u2019Empowerment'],
@@ -60,10 +60,10 @@
      ========================================================= */
   var T = {
     en: {
-      'sk.bplan':'Business Planning','sk.inv':'Inventory Planning &amp; Management','sk.fcst':'Forecasting','sk.comm':'Commercial Acumen','sk.strat':'Strategic Operations',
-      'sk.stake':'Stakeholder Management &amp; Influence','sk.change':'Driving Change','sk.prio':'Prioritization &amp; Problem Solving','sk.pm':'Project Management',
-      'sk.ai':'AI &amp; AI Programming','sk.process':'Process &amp; Layout Design','sk.log':'Logistics &amp; Inbound','ui.builtat':'Built at:',
-      'ui.seerole':'See the role →','ui.talk':'Let\u2019s talk →','sp.nextmeta':'Where I\u2019m focusing next'
+      'sk.ai':'AI &amp; automation','sk.bpf':'Business planning &amp; forecasting','sk.sup':'Supply &amp; inventory planning','sk.opslog':'Operations &amp; logistics',
+      'sk.strat':'Strategy','sk.comm':'Commercial acumen','sk.resp':'Responsive business','sk.proc':'Process improvement',
+      'sk.stake':'Stakeholder management &amp; influence','sk.coach':'Coaching &amp; people leadership',
+      'ui.builtat':'Built at:','ui.seerole':'See the role →','ui.talk':'Let\u2019s talk →','sp.nextmeta':'Where I\u2019m focusing next'
     },
     it: {
       'nav.journey':'Percorso','nav.how':'Come lavoro','nav.career':'Carriera','nav.skills':'Competenze','nav.projects':'Costruito con l\u2019AI','nav.contact':'Contatti',
@@ -75,52 +75,46 @@
       'j.hint':'Clicca su una tappa per vedere i risultati principali.',
       'st.mfg':'Produzione','st.log':'Logistica','st.inv':'Inventario','st.sup':'Supply','st.ops':'Strategic Ops','st.bp':'Business Planning','st.next':'Prossimo passo','st.nextsub':'Più vicino al consumatore e al mercato',
       'ui.seerole':'Vedi il ruolo →','ui.talk':'Parliamone →','sp.nextmeta':'Su cosa mi concentro ora',
-      'j.learned':'Cosa ho imparato',
-      'l.1.t':'Salute dell\u2019inventario e closeout','l.1.p':'Gestire l\u2019inventario e il piano di closeout insieme ai factory store e a Finance.',
-      'l.2.t':'Tutta la catena','l.2.p':'Come prodotto, supply, inventario e capacità si riflettono sulla redditività.',
-      'l.3.t':'Dal reporting alle decisioni','l.3.p':'Review che si chiudono con decisioni, responsabili e follow-through.',
-      'l.4.t':'Strumenti che scalano','l.4.p':'Costruire strumenti di pianificazione che i team adottano davvero.',
-      'l.5.t':'Allineamento senza autorità formale','l.5.p':'Sport, Marketplace e team Global su un unico piano.',
       'h.title':'Come lavoro',
-      'h.1.t':'Innovazione e mentalità AI','h.1.p':'Trasformo AI, automazione e nuovi strumenti in modi di lavorare concreti – meno lavoro manuale, insight più rapidi – e aiuto gli altri a sviluppare le stesse capacità.',
-      'h.2.t':'Conosco il business','h.2.p':'Conoscenza approfondita di Global Football end to end – Sport, Marketplace, supply e partner licensed – e la rete giusta per attivare la soluzione.',
-      'h.3.t':'Problem solver','h.3.p':'Capisco il problema prima di passare alle soluzioni, individuo presto i gap e trasformo l\u2019ambiguità in azioni chiare.',
-      'h.4.t':'Risultati e ownership','h.4.p':'Mi muovo in fretta, mi prendo la responsabilità e porto a risultato priorità complesse tra EMEA e Global.',
-      'h.5.t':'Connettore e collaboratore','h.5.p':'Favorisco il lavoro di squadra, valorizzo punti di vista diversi e riunisco i partner giusti per far avanzare il lavoro.',
+      'h.1.t':'AI e innovazione','h.1.p':'Trasformo nuovi strumenti in modi di lavorare migliori.',
+      'h.2.t':'Conosco il business','h.2.p':'Il football end to end, e chi chiamare.',
+      'h.3.t':'Problem solver','h.3.p':'Prima capisco il problema, poi la soluzione.',
+      'h.4.t':'Risultati e ownership','h.4.p':'Mi muovo in fretta e rispondo del risultato.',
+      'h.5.t':'Connettore','h.5.p':'Riunisco i partner giusti.',
       'c.title':'Carriera','c.nikesub':'· Nike e Converse EMEA, Hilversum','c.before':'Prima di Nike',
       'ui.showing':'Ruoli in cui ho sviluppato:','ui.clear':'Rimuovi ✕','ui.show':'Mostra dettagli','ui.hide':'Nascondi dettagli','ui.builtat':'Sviluppata in:','tag.stretch':'Stretch',
       'd.bp':'ago 2026 – oggi','d.ftbl':'ott 2023 – lug 2026','d.ops':'set 2022 – ott 2023','d.collab':'lug 2021 – set 2022','d.conv':'mar 2017 – lug 2021','d.jomc':'giu – ago 2014',
-      'r.bp.s':'Responsabile dell\u2019Operating Plan mensile e della pianificazione multi-stagione di EMEA Football.',
+      'r.bp.s':'OP mensile e piano multi-stagione di EMEA Football.',
       'r.bp.1':'Collaboro con Finance, Sales, Assortment Planning e Inventory per allineare piani di ricavi, margine, inventario e marketplace.',
       'r.bp.2':'Ho progettato e costruito la OP Dashboard: un\u2019unica vista multi-stagione integrata di performance, evoluzione del piano, rischi e opportunità, che sposta le review dal reporting alle decisioni.',
       'r.bp.3':'Ho costruito le linee guida strategiche per le prossime stagioni su canale, prodotto e marketplace.',
       'r.bp.4':'Ho rafforzato l\u2019allineamento tra EMEA e Global, traducendo dati complessi in raccomandazioni chiare per il leadership.',
-      'r.ftbl.s':'Ho guidato la strategia di supply per EMEA Football, trasformando domanda, capacità e priorità in raccomandazioni chiare.',
+      'r.ftbl.s':'Strategia di supply per club e federazioni di EMEA Football.',
       'r.ftbl.1':'Ho unito gli insight di Consumer Planning, Merchandising, Sales e Operations in raccomandazioni su salute dell\u2019inventario, allocazione della capacità e readiness del prodotto.',
       'r.ftbl.2':'Responsabile della supply di un programma responsive di maglie dei club: ho allineato i club con Global Operations per assicurare la capacità, ridurre il lead time di 4 mesi e abilitare il riassortimento in stagione – inclusa la risposta per il PSG dopo la vittoria in Champions League.',
       'r.ftbl.3':'Ho influenzato la strategia di supply dell\u2019abbigliamento Global Football intorno a Mondiali, Champions League e campionati nazionali, per 8 grandi club.',
       'r.ftbl.4':'Ho pianificato supply e inventario licensed con i team Global per partner come PSG e FFF, e migliorato i tempi di consegna per Inter e NFF.',
       'r.ftbl.5':'Ho sviluppato un Buy Sign-Off Report usato da oltre 40 planner per ridurre gli acquisti in eccesso e velocizzare le decisioni; ho fatto coaching e mentoring ai supply planner.',
-      'r.ops.s':'Ho guidato la strategia di inventario EMEA, il forecast di closeout e il ritmo settimanale di business.',
+      'r.ops.s':'Strategia di inventario EMEA e forecast di closeout.',
       'r.ops.1':'Ho guidato la strategia di inventario EMEA su $8,9 mld di inventario, raggiungendo un target di 17,5 settimane di copertura e contribuendo a ridurre l\u2019overstock del 15% dopo il COVID. Riconoscimento: Maxime Award.',
       'r.ops.2':'Responsabile del forecast di closeout dell\u2019inventario e della sua comunicazione ai factory store e a Finance.',
       'r.ops.3':'Ho condotto Business Review settimanali per un team di 50 persone, collegando i risultati alla strategia e guidando le azioni correttive.',
       'r.ops.4':'Ho guidato Development Days su strategia, comunicazione e feedback; il team ha ottenuto il 97% sull\u2019Empowerment nella survey di engagement.',
-      'r.collab.s':'Supply planning end-to-end per collaborazioni premium e lanci di alto profilo: portafoglio da oltre $800M e più di 200 SKU.',
+      'r.collab.s':'Supply dei lanci per collaborazioni premium: oltre $800M, più di 200 SKU.',
       'r.collab.1':'Ho pianificato lanci importanti come Off-White e Travis Scott, garantendo copertura completa del mercato e un sell-through più rapido nella prima settimana.',
       'r.collab.2':'Ho lavorato con Consumer Planning, Global Operations e Marketing per ottimizzare l\u2019esecuzione dei lanci e il flusso di inventario tra i canali.',
       'r.collab.3':'Ho costruito un template Excel collegato ai dati SAP, migliorando l\u2019accuratezza degli acquisti e riducendo il lavoro manuale; ho ottimizzato la capacità produttiva limitando il rischio di inventario.',
-      'r.conv.s':'Da stagista a interim manager: prima la logistica inbound, poi la gestione dell\u2019inventario.',
+      'r.conv.s':'Da stagista a interim manager.',
       'r.conv.1':'Interim manager nel 2019 (oltre 8 mesi): ho guidato un team di 5 persone su ~20M di unità e ~$800M di ricavi annui.',
       'r.conv.2':'Ho guidato il programma Read &amp; React per Chuck Taylor, abilitando una supply a lead time ridotto e catturando domanda aggiuntiva.',
       'r.conv.3':'Ho creato un coverage report adottato da oltre 500 persone in EMEA; ho guidato un\u2019iniziativa globale sugli acquisti per ottimizzare la capacità e ridurre i sovrapprezzi.',
       'r.conv.4':'In precedenza: Supply Chain Inbound Specialist (2017–18), responsabile del flusso inbound EMEA via nave e via aerea e delle business review con i 3PL; ho iniziato come Inventory Management Intern (2017).',
-      'r.sit.s':'Ho analizzato le performance logistiche e di qualità del servizio per supportare le decisioni operative: il mio primo legame tra dati e decisioni.',
-      'r.jomc.s':'Ho progettato il layout di un nuovo reparto produttivo, poi approvato da BMW come benchmark di best practice; ho misurato il takt time e ridotto i tempi morti.',
+      'r.sit.s':'Analisi della logistica e della qualità del servizio.',
+      'r.jomc.s':'Layout produttivo approvato da BMW come best practice.',
       's.title':'Competenze','s.intro':'Seleziona una competenza per vedere dove l\u2019ho sviluppata: i ruoli si evidenziano in Carriera.',
-      'sk.bplan':'Business Planning','sk.inv':'Pianificazione e gestione dell\u2019inventario','sk.fcst':'Forecasting','sk.comm':'Visione commerciale','sk.strat':'Strategic Operations',
-      'sk.stake':'Gestione degli stakeholder e influenza','sk.change':'Guidare il cambiamento','sk.prio':'Prioritizzazione e problem solving','sk.pm':'Project management',
-      'sk.ai':'AI e programmazione con l\u2019AI','sk.process':'Progettazione di processi e layout','sk.log':'Logistica e inbound',
+      'sk.ai':'AI e automazione','sk.bpf':'Business planning e forecasting','sk.sup':'Pianificazione di supply e inventario','sk.opslog':'Operations e logistica',
+      'sk.strat':'Strategia','sk.comm':'Visione commerciale','sk.resp':'Responsive business','sk.proc':'Miglioramento dei processi',
+      'sk.stake':'Gestione degli stakeholder e influenza','sk.coach':'Coaching e leadership delle persone',
       's.toolkit':'Strumenti','tk.plan':'Pianificazione ed ERP','tk.data':'Dati e BI','tk.ai':'AI','tk.build':'Sviluppo e pubblicazione','tk.excel':'Excel (avanzato, macro)',
       's.langs':'Lingue','lg.it':'Italiano','lg.en':'Inglese','lg.es':'Spagnolo','lg.nl':'Olandese','lv.native':'Madrelingua','lv.fluent':'Fluente',
       'p.title':'Costruito con l\u2019AI','p.op.eye':'Automazione della pianificazione',
@@ -150,52 +144,46 @@
       'j.hint':'Haz clic en una etapa para ver los logros clave.',
       'st.mfg':'Producción','st.log':'Logística','st.inv':'Inventario','st.sup':'Supply','st.ops':'Strategic Ops','st.bp':'Business Planning','st.next':'Siguiente paso','st.nextsub':'Más cerca del consumidor y del mercado',
       'ui.seerole':'Ver el rol →','ui.talk':'Hablemos →','sp.nextmeta':'Dónde me enfoco ahora',
-      'j.learned':'Lo que he aprendido',
-      'l.1.t':'Salud del inventario y closeout','l.1.p':'Gestionar el inventario y el plan de closeout junto a las factory stores y Finance.',
-      'l.2.t':'Toda la cadena','l.2.p':'Cómo producto, supply, inventario y capacidad impactan en la rentabilidad.',
-      'l.3.t':'Del reporting a las decisiones','l.3.p':'Revisiones que terminan en decisiones, responsables y seguimiento.',
-      'l.4.t':'Herramientas que escalan','l.4.p':'Construir herramientas de planificación que los equipos de verdad adoptan.',
-      'l.5.t':'Alineación sin autoridad formal','l.5.p':'Sport, Marketplace y los equipos globales en un único plan.',
       'h.title':'Cómo trabajo',
-      'h.1.t':'Innovación y mentalidad IA','h.1.p':'Convierto la IA, la automatización y las nuevas herramientas en formas de trabajar prácticas – menos trabajo manual, insights más rápidos – y ayudo a otros a desarrollar esa capacidad.',
-      'h.2.t':'Conozco el negocio','h.2.p':'Conocimiento profundo de Global Football de principio a fin – Sport, Marketplace, supply y partners licensed – y la red para activar la solución adecuada.',
-      'h.3.t':'Resolución de problemas','h.3.p':'Entiendo el problema antes de pasar a las soluciones, detecto pronto los gaps y convierto la ambigüedad en acciones claras.',
-      'h.4.t':'Resultados y ownership','h.4.p':'Me muevo rápido, asumo la responsabilidad y llevo prioridades complejas a resultados entre EMEA y Global.',
-      'h.5.t':'Conector y colaborador','h.5.p':'Fomento el trabajo en equipo, valoro los distintos puntos de vista y reúno a los partners adecuados para avanzar.',
+      'h.1.t':'IA e innovación','h.1.p':'Convierto nuevas herramientas en mejores formas de trabajar.',
+      'h.2.t':'Conozco el negocio','h.2.p':'El fútbol de principio a fin, y a quién llamar.',
+      'h.3.t':'Resolución de problemas','h.3.p':'Primero entiendo el problema, luego la solución.',
+      'h.4.t':'Resultados y ownership','h.4.p':'Me muevo rápido y respondo del resultado.',
+      'h.5.t':'Conector','h.5.p':'Reúno a los partners adecuados.',
       'c.title':'Carrera','c.nikesub':'· Nike y Converse EMEA, Hilversum','c.before':'Antes de Nike',
       'ui.showing':'Roles donde desarrollé:','ui.clear':'Quitar ✕','ui.show':'Ver detalles','ui.hide':'Ocultar detalles','ui.builtat':'Desarrollada en:','tag.stretch':'Stretch',
       'd.bp':'ago 2026 – actualidad','d.ftbl':'oct 2023 – jul 2026','d.ops':'sep 2022 – oct 2023','d.collab':'jul 2021 – sep 2022','d.conv':'mar 2017 – jul 2021','d.jomc':'jun – ago 2014',
-      'r.bp.s':'Responsable del Operating Plan mensual y de la planificación multitemporada de EMEA Football.',
+      'r.bp.s':'OP mensual y plan multitemporada de EMEA Football.',
       'r.bp.1':'Colaboro con Finance, Sales, Assortment Planning e Inventory para alinear los planes de ingresos, margen, inventario y mercado.',
       'r.bp.2':'Diseñé y construí el OP Dashboard: una única vista multitemporada integrada de rendimiento, evolución del plan, riesgos y oportunidades, que lleva las revisiones del reporting a las decisiones.',
       'r.bp.3':'Construí la guía estratégica de las próximas temporadas por canal, producto y mercado.',
       'r.bp.4':'Reforcé la alineación entre EMEA y Global, convirtiendo datos complejos en recomendaciones claras para la dirección.',
-      'r.ftbl.s':'Lideré la estrategia de supply de EMEA Football, convirtiendo demanda, capacidad y prioridades en recomendaciones claras.',
+      'r.ftbl.s':'Estrategia de supply para clubes y federaciones de EMEA Football.',
       'r.ftbl.1':'Uní los insights de Consumer Planning, Merchandising, Sales y Operations en recomendaciones sobre salud del inventario, asignación de capacidad y readiness del producto.',
       'r.ftbl.2':'Responsable del supply de un programa responsive de camisetas de clubes: alineé a los clubes con Global Operations para asegurar capacidad, reducir el lead time en 4 meses y permitir la reposición en temporada – incluida la respuesta para el PSG tras ganar la Champions League.',
       'r.ftbl.3':'Influí en la estrategia de supply de ropa de Global Football en torno al Mundial, la Champions League y las ligas nacionales, para 8 grandes clubes.',
       'r.ftbl.4':'Planifiqué supply e inventario licensed con los equipos globales para partners como PSG y FFF, y mejoré los plazos de entrega para Inter y NFF.',
       'r.ftbl.5':'Desarrollé un Buy Sign-Off Report usado por más de 40 planners para reducir las compras en exceso y acelerar las decisiones; formé y mentoricé a supply planners.',
-      'r.ops.s':'Lideré la estrategia de inventario de EMEA, el forecast de closeout y el ritmo semanal de negocio.',
+      'r.ops.s':'Estrategia de inventario de EMEA y forecast de closeout.',
       'r.ops.1':'Lideré la estrategia de inventario de EMEA sobre 8.900 M$ de inventario, alcanzando un objetivo de 17,5 semanas de cobertura y contribuyendo a reducir el sobrestock un 15% tras el COVID. Reconocido con el Maxime Award.',
       'r.ops.2':'Responsable del forecast de closeout del inventario y de su comunicación a las factory stores y a Finance.',
       'r.ops.3':'Dirigí las Business Reviews semanales de un equipo de 50 personas, conectando resultados con la estrategia e impulsando acciones correctivas.',
       'r.ops.4':'Lideré Development Days sobre estrategia, comunicación y feedback; el equipo obtuvo un 97% en Empowerment en la encuesta de engagement.',
-      'r.collab.s':'Supply planning end-to-end para colaboraciones premium y lanzamientos de alto perfil: cartera de más de 800 M$ y más de 200 SKU.',
+      'r.collab.s':'Supply de lanzamientos para colaboraciones premium: más de 800 M$, más de 200 SKU.',
       'r.collab.1':'Planifiqué grandes lanzamientos como Off-White y Travis Scott, asegurando cobertura total del mercado y un sell-through más rápido en la primera semana.',
       'r.collab.2':'Trabajé con Consumer Planning, Global Operations y Marketing para optimizar la ejecución de los lanzamientos y el flujo de inventario entre canales.',
       'r.collab.3':'Construí una plantilla de Excel conectada a datos de SAP, mejorando la precisión de compra y reduciendo el trabajo manual; optimicé la capacidad de fábrica limitando el riesgo de inventario.',
-      'r.conv.s':'De becario a manager interino: primero logística inbound, después gestión de inventario.',
+      'r.conv.s':'De becario a manager interino.',
       'r.conv.1':'Manager interino en 2019 (más de 8 meses): lideré un equipo de 5 personas con ~20M de unidades y ~800 M$ de ingresos anuales.',
       'r.conv.2':'Impulsé el programa Read &amp; React para Chuck Taylor, habilitando un supply con lead time corto y captando demanda adicional.',
       'r.conv.3':'Creé un informe de cobertura adoptado por más de 500 personas en EMEA; lideré una iniciativa global de compras para optimizar la capacidad y reducir recargos.',
       'r.conv.4':'Antes: Supply Chain Inbound Specialist (2017–18), responsable del flujo inbound de EMEA por mar y aire y de las business reviews con los 3PL; empecé como Inventory Management Intern (2017).',
-      'r.sit.s':'Analicé el rendimiento logístico y la calidad del servicio para apoyar decisiones operativas: mi primer vínculo entre datos y decisiones.',
-      'r.jomc.s':'Diseñé la distribución de un nuevo departamento de producción, aprobada después por BMW como referencia de buenas prácticas; medí el takt time y reduje los tiempos muertos.',
+      'r.sit.s':'Análisis de logística y calidad del servicio.',
+      'r.jomc.s':'Layout de producción aprobado por BMW como buena práctica.',
       's.title':'Competencias','s.intro':'Selecciona una competencia para ver dónde la desarrollé: los roles se resaltan en Carrera.',
-      'sk.bplan':'Business Planning','sk.inv':'Planificación y gestión de inventario','sk.fcst':'Forecasting','sk.comm':'Visión comercial','sk.strat':'Strategic Operations',
-      'sk.stake':'Gestión de stakeholders e influencia','sk.change':'Impulsar el cambio','sk.prio':'Priorización y resolución de problemas','sk.pm':'Gestión de proyectos',
-      'sk.ai':'IA y programación con IA','sk.process':'Diseño de procesos y layout','sk.log':'Logística e inbound',
+      'sk.ai':'IA y automatización','sk.bpf':'Business planning y forecasting','sk.sup':'Planificación de supply e inventario','sk.opslog':'Operaciones y logística',
+      'sk.strat':'Estrategia','sk.comm':'Visión comercial','sk.resp':'Responsive business','sk.proc':'Mejora de procesos',
+      'sk.stake':'Gestión de stakeholders e influencia','sk.coach':'Coaching y liderazgo de personas',
       's.toolkit':'Herramientas','tk.plan':'Planificación y ERP','tk.data':'Datos y BI','tk.ai':'IA','tk.build':'Desarrollo y publicación','tk.excel':'Excel (avanzado, macros)',
       's.langs':'Idiomas','lg.it':'Italiano','lg.en':'Inglés','lg.es':'Español','lg.nl':'Neerlandés','lv.native':'Nativo','lv.fluent':'Fluido',
       'p.title':'Hecho con IA','p.op.eye':'Automatización de la planificación',
@@ -225,13 +213,10 @@
   /* =========================================================
      3. VALUE CHAIN
      ========================================================= */
-  var curStage = 'bp';
-  var spBody = document.querySelector('.sp-body');
+  var curStage = 'bp', spBody = document.querySelector('.sp-body');
   function renderStage(animate) {
     var s = STAGES[curStage];
-    document.querySelectorAll('.chain button').forEach(function (b) {
-      b.setAttribute('aria-selected', b.getAttribute('data-stage') === curStage ? 'true' : 'false');
-    });
+    document.querySelectorAll('.chain button').forEach(function (b) { b.setAttribute('aria-selected', b.getAttribute('data-stage') === curStage ? 'true' : 'false'); });
     document.getElementById('sp-meta').innerHTML = curStage === 'next' ? t('sp.nextmeta') : s.meta;
     document.getElementById('sp-title').innerHTML = t('st.' + curStage);
     document.getElementById('sp-wins').innerHTML = (s[lang] || s.en).map(function (w) { return '<li>' + w + '</li>'; }).join('');
@@ -240,11 +225,8 @@
     else { link.innerHTML = t('ui.talk'); link.setAttribute('href', '#contact'); link.removeAttribute('data-role-link'); }
     if (animate) { spBody.classList.remove('anim'); void spBody.offsetWidth; spBody.classList.add('anim'); }
   }
-  function stepStage(d) {
-    var i = STAGE_ORDER.indexOf(curStage);
-    curStage = STAGE_ORDER[(i + d + STAGE_ORDER.length) % STAGE_ORDER.length];
-    renderStage(true);
-  }
+  function stepStage(d) { var i = STAGE_ORDER.indexOf(curStage); curStage = STAGE_ORDER[(i + d + STAGE_ORDER.length) % STAGE_ORDER.length]; renderStage(true); }
+  function focusStage() { var b = document.querySelector('.chain button[data-stage="' + curStage + '"]'); if (b) b.focus(); }
   document.querySelectorAll('.chain button').forEach(function (b) {
     b.addEventListener('click', function () { curStage = b.getAttribute('data-stage'); renderStage(true); });
     b.addEventListener('keydown', function (e) {
@@ -252,7 +234,6 @@
       if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); stepStage(-1); focusStage(); }
     });
   });
-  function focusStage() { var b = document.querySelector('.chain button[data-stage="' + curStage + '"]'); if (b) b.focus(); }
   document.querySelector('.sp-nav.prev').addEventListener('click', function () { stepStage(-1); });
   document.querySelector('.sp-nav.next').addEventListener('click', function () { stepStage(1); });
   document.getElementById('sp-link').addEventListener('click', function (e) {
@@ -267,7 +248,7 @@
   /* =========================================================
      4. SKILLS
      ========================================================= */
-  var activeSkill = null, grid = document.getElementById('skill-grid');
+  var activeSkill = null, grid = document.getElementById('skill-grid'), expanded = {};
   function renderSkills() {
     grid.innerHTML = '';
     SKILLS.forEach(function (s) {
@@ -281,13 +262,24 @@
     });
     document.querySelectorAll('.role-skills').forEach(function (box) {
       var r = box.getAttribute('data-for'); box.innerHTML = '';
-      SKILLS.forEach(function (s) {
-        if (s.roles.indexOf(r) === -1) return;
+      var list = SKILLS.filter(function (s) { return s.roles.indexOf(r) > -1; });
+      // keep the active skill visible even if it is beyond the limit
+      var show = expanded[r] ? list : list.slice(0, MAX_CHIPS);
+      if (activeSkill && show.every(function (s) { return s.k !== activeSkill; })) {
+        var a = list.filter(function (s) { return s.k === activeSkill; })[0]; if (a) show = show.slice(0, MAX_CHIPS - 1).concat([a]);
+      }
+      show.forEach(function (s) {
         var c = document.createElement('button');
         c.type = 'button'; c.className = 'skill-chip' + (activeSkill === s.k ? ' on' : '');
         c.setAttribute('data-skill', s.k); c.innerHTML = t('sk.' + s.k);
         box.appendChild(c);
       });
+      if (list.length > show.length) {
+        var m = document.createElement('button');
+        m.type = 'button'; m.className = 'chip-more'; m.setAttribute('data-more', r);
+        m.textContent = '+' + (list.length - show.length);
+        box.appendChild(m);
+      }
     });
   }
   function applyFilter() {
@@ -306,7 +298,8 @@
   }
   document.addEventListener('click', function (e) {
     var card = e.target.closest('.skill-card'); if (card) { setSkill(card.getAttribute('data-skill'), true); return; }
-    var chip = e.target.closest('.skill-chip'); if (chip) setSkill(chip.getAttribute('data-skill'), false);
+    var chip = e.target.closest('.skill-chip'); if (chip) { setSkill(chip.getAttribute('data-skill'), false); return; }
+    var more = e.target.closest('.chip-more'); if (more) { expanded[more.getAttribute('data-more')] = true; renderSkills(); }
   });
   document.getElementById('filter-clear').addEventListener('click', function () { activeSkill = null; applyFilter(); });
 
@@ -317,9 +310,7 @@
     lang = T[l] ? l : 'en';
     i18nNodes.forEach(function (el) { el.innerHTML = t(el.getAttribute('data-i18n')); });
     document.documentElement.lang = lang;
-    document.querySelectorAll('.lang button').forEach(function (b) {
-      var on = b.getAttribute('data-lang') === lang; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
+    document.querySelectorAll('.lang button').forEach(function (b) { var on = b.getAttribute('data-lang') === lang; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
     applyFilter(); renderStage(false);
     try { localStorage.setItem('gs-lang', lang); } catch (e) {}
   }
